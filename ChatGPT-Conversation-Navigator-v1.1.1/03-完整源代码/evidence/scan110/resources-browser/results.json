@@ -1,0 +1,31 @@
+{
+  "browser": "158.0.8127.0",
+  "security": "normal Chromium web security, no disable-web-security or insecure-content flags",
+  "checks": [
+    {
+      "name": "file-service pointer resolves real PNG bytes with no CDN credentials",
+      "status": "passed"
+    },
+    {
+      "name": "CDN with mismatched Access-Control-Allow-Origin fails closed under real browser CORS",
+      "status": "passed"
+    },
+    {
+      "name": "file metadata 403 returns unavailable without forwarding credentials to another host",
+      "status": "passed"
+    },
+    {
+      "name": "postMessage contains neither signed URLs, auth tokens nor raw workspace IDs",
+      "status": "passed"
+    }
+  ],
+  "errors": [],
+  "scope": "real browser fetch/CORS/structured-clone transport, mocked same-origin metadata and signed CDN",
+  "passed": true,
+  "finishedAt": "2026-12-04T05:44:40.301Z",
+  "requestCounts": {
+    "session": 3,
+    "metadata": 3,
+    "cdn": 2
+  }
+}

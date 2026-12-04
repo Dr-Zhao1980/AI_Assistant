@@ -1,0 +1,62 @@
+{
+  "browser": "158.0.8127.0",
+  "scope": "Exact standalone userscript bundle in Chromium; synthetic ChatGPT responses, no Tampermonkey manager or logged-in website.",
+  "bundleSha256": "edd6c788d0898893bc202fe4f567182938f1ad6ade0205e4aea4e706fced6d82",
+  "checks": [
+    {
+      "name": "Standalone built file initializes once and captures complete hidden branches",
+      "status": "passed",
+      "ms": 437,
+      "detail": {
+        "branchPaths": 2
+      }
+    },
+    {
+      "name": "Built three-mode switch persists through real browser reload",
+      "status": "passed",
+      "ms": 243,
+      "detail": {
+        "modes": 3,
+        "persistent": true
+      }
+    },
+    {
+      "name": "Built export center uses native top-layer dialog and exposes 17 formats",
+      "status": "passed",
+      "ms": 452,
+      "detail": {
+        "topLayer": true,
+        "formats": 17
+      }
+    },
+    {
+      "name": "Built CSV exporter produces an actual UTF-8 BOM download with Chinese text",
+      "status": "passed",
+      "ms": 359,
+      "detail": {
+        "bytes": 1517
+      }
+    },
+    {
+      "name": "Built cache and compressed backup preserve bookmarks and both branch endpoints",
+      "status": "passed",
+      "ms": 781,
+      "detail": {
+        "nodes": 83,
+        "bookmark": true,
+        "compression": "ccn-backup-gzip"
+      }
+    },
+    {
+      "name": "Repeated injection keeps a single runtime and DOM owner",
+      "status": "passed",
+      "ms": 425,
+      "detail": {
+        "rootCount": 1
+      }
+    }
+  ],
+  "pageErrors": [],
+  "passed": true,
+  "finishedAt": "2026-12-04T05:48:22.193Z"
+}

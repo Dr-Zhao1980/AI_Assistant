@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="604" height="553" viewBox="0 0 604 553" role="img" aria-labelledby="title"><title id="title">CCN v1.1.0 中文与数学验收样例 — 分支图</title><desc>共 6 个可见消息节点。由 CCN 本地数据模型生成，连线表示父子关系。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="system-ui, Noto Sans CJK SC, Microsoft YaHei, sans-serif"><text x="32" y="38" font-size="23" font-weight="600" fill="#19212c">CCN v1.1.0 中文与数学验收样例</text><text x="32" y="66" font-size="12" fill="#596574">6 条消息 · 共同祖先只显示一次 · 绿色为当前路径</text><g><title>u1
+请验证中文、数学公式、代码和真正的分支。</title><rect x="32" y="110" width="245" height="46" rx="6" fill="#eaf4ef" stroke="#2c7964"/><text x="44" y="128" font-size="10" fill="#596574">1. 用户 · 当前分支</text><text x="44" y="145" font-size="11.5" fill="#19212c">请验证中文、数学公式、代码和真正的分支。</text></g><path d="M 44 152 V 166 H 44 V 178" fill="none" stroke="#9ba8b6" stroke-width="1.4"/><g><title>a1
+# 公式与中文
+
+行内美元：$E=mc^2$；括号：\(\alpha+\beta=\gamma\)。中文不会乱码：天地玄黄，符号 ∑→∞ 😀。
+
+$$
+\frac{1}{n}\sum_{i=1}^{n}(x_i-\bar x)^2=\sigma^2
+$$
+
+\[
+A=\begin{pmatrix}1&amp;2\\3&amp;4\end{pmatrix},\quad \sqrt{x^2+y^2},\quad \int_0^1 x^2\,dx=\frac13
+\]
+
+| 项目 | 值 |
+|---|---|
+| 中文单元格 | 完整可读 |
+| 方差 | $\sigma^2$ |
+
+~~~python
+# 中文注释
+import math
+def variance(xs):
+    mean = sum(xs) / len(xs)
+    return sum((x - mean)**2 for x in xs) / len(xs)
+print(&quot;中文输出&quot;, variance([1, 2, 3]))
+~~~
+</title><rect x="32" y="178" width="245" height="46" rx="6" fill="#eaf4ef" stroke="#2c7964"/><text x="44" y="196" font-size="10" fill="#596574">2. AI 回复 · 当前分支</text><text x="44" y="213" font-size="11.5" fill="#19212c"># 公式与中文 行内美元：$E=mc^2$；括号：\(\</text></g><path d="M 44 220 V 234 H 44 V 246" fill="none" stroke="#9ba8b6" stroke-width="1.4"/><g><title>u2
+原问题：给出一句解释。</title><rect x="32" y="246" width="245" height="46" rx="6" fill="#f4f6f8" stroke="#cbd3db"/><text x="44" y="264" font-size="10" fill="#596574">3. 用户</text><text x="44" y="281" font-size="11.5" fill="#19212c">原问题：给出一句解释。</text></g><path d="M 44 288 V 302 H 44 V 314" fill="none" stroke="#9ba8b6" stroke-width="1.4"/><g><title>a2
+原始分支的结论，保留但不与改写分支合并。</title><rect x="32" y="314" width="245" height="46" rx="6" fill="#f4f6f8" stroke="#cbd3db"/><text x="44" y="332" font-size="10" fill="#596574">4. AI 回复</text><text x="44" y="349" font-size="11.5" fill="#19212c">原始分支的结论，保留但不与改写分支合并。</text></g><path d="M 44 220 V 370 H 314 V 382" fill="none" stroke="#9ba8b6" stroke-width="1.4"/><g><title>u2-edit
+编辑后的问题：再解释一次。</title><rect x="302" y="382" width="245" height="46" rx="6" fill="#eaf4ef" stroke="#2c7964"/><text x="314" y="400" font-size="10" fill="#596574">5. 用户 · 当前分支</text><text x="314" y="417" font-size="11.5" fill="#19212c">编辑后的问题：再解释一次。</text></g><path d="M 314 424 V 438 H 314 V 450" fill="none" stroke="#9ba8b6" stroke-width="1.4"/><g><title>a2-edit
+当前分支的结论，结构父节点应被折叠。</title><rect x="302" y="450" width="245" height="46" rx="6" fill="#eaf4ef" stroke="#2c7964"/><text x="314" y="468" font-size="10" fill="#596574">6. AI 回复 · 当前分支</text><text x="314" y="485" font-size="11.5" fill="#19212c">当前分支的结论，结构父节点应被折叠。</text></g></g></svg>

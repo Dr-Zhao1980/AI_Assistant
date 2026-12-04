@@ -1,0 +1,7 @@
+node_modules/
+dist/
+release/
+evidence/e2e/temporary-profile/
+evidence/e2e/failure.png
+evidence/e2e/profile-debug.png
+*.log

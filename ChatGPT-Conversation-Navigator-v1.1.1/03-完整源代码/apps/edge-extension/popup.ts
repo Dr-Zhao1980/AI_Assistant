@@ -1,0 +1,7 @@
+let activeTab:chrome.tabs.Tab|undefined;
+void chrome.tabs.query({active:true,currentWindow:true}).then(([tab])=>{activeTab=tab;const supported=!!tab?.url&&/^https:\/\/(chatgpt\.com|chat\.openai\.com)(\/|$)/.test(tab.url);document.getElementById('context')!.textContent=supported?'当前标签页可使用 CCN':'请先打开 ChatGPT 网页';for(const id of ['toggle','sidepanel','export'])(document.getElementById(id)as HTMLButtonElement).disabled=!supported;});
+document.getElementById('toggle')!.onclick=async()=>{if(!activeTab?.id)return;try{await chrome.tabs.sendMessage(activeTab.id,{type:'ccn-ui',action:'toggle'});window.close();}catch{document.getElementById('context')!.textContent='请刷新 ChatGPT 页面后重试';}};
+document.getElementById('sidepanel')!.onclick=async()=>{if(!activeTab?.id)return;if(chrome.sidePanel?.open){try{await chrome.sidePanel.open({tabId:activeTab.id});window.close();return;}catch{/* fall back */}}try{await chrome.tabs.sendMessage(activeTab.id,{type:'ccn-ui',action:'settings',data:{collapsed:false,panelMode:'overlay'}});window.close();}catch{document.getElementById('context')!.textContent='此版本不支持原生侧栏；请刷新网页使用内嵌导航';}};
+document.getElementById('options')!.onclick=()=>void chrome.runtime.openOptionsPage();
+
+document.getElementById('export')!.onclick=async()=>{if(!activeTab?.id)return;try{const reply=await chrome.tabs.sendMessage(activeTab.id,{type:'ccn-ui',action:'show-export'});if(!reply?.ok)throw Error('not-ready');window.close();}catch{document.getElementById('context')!.textContent='请刷新 ChatGPT 页面后重试';}};

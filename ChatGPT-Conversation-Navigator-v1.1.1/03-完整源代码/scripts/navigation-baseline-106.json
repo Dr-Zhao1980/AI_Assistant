@@ -1,0 +1,63 @@
+{
+  "baseline": "ChatGPT Conversation Navigator v1.0.6",
+  "baselineArchiveSha256": "7f6aada5d3e118325d6d8dc4ada4fd8eb825c95fdec956638b495dfc99f6d834",
+  "recordedAt": "2026-12-04T05:31:12.304Z",
+  "files": [
+    {
+      "path": "packages/navigation/index.ts",
+      "bytes": 16494,
+      "sha256": "b364589ba1a718fe923361c006659090a5830a3b2ca415f6386dc77fa4146eef"
+    },
+    {
+      "path": "packages/adapters/native-navigation.ts",
+      "bytes": 21767,
+      "sha256": "daf3e33c8975fa34b384d50287fee2a691b226784c821e8b2992f7ed5adaa44f"
+    },
+    {
+      "path": "packages/adapters/navigation.ts",
+      "bytes": 14577,
+      "sha256": "392daa6f0269264afa04ebb522e5c6b65613641eea51fd88e826166b91a55ff3"
+    },
+    {
+      "path": "packages/adapters/bridge.ts",
+      "bytes": 7509,
+      "sha256": "603b142fb9ffe2b9ece06608e190dcf14f8adb57a3d0da6ede4e11e1abc6d4db"
+    },
+    {
+      "path": "packages/adapters/dom.ts",
+      "bytes": 7242,
+      "sha256": "a0d57ee2f01f060d374aaf25050c35a873e93fb9c14fd7fcf93de2aa93f5c146"
+    },
+    {
+      "path": "packages/adapters/page-world.ts",
+      "bytes": 25057,
+      "sha256": "1acb96a8aa3c95ebdc15fd3330c5e27dd1e4f02eede7ede00716d23c25395e2d"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "native-engine-construction",
+      "path": "packages/ui/runtime.ts",
+      "start": "   this.nav=new NavigationEngine(",
+      "end": "\n",
+      "bytes": 367,
+      "sha256": "efa676141d0c29435424a9280d901a4202b32863f12521f64ab8a26fdd71d776"
+    },
+    {
+      "name": "verified-navigation-actions",
+      "path": "packages/ui/runtime.ts",
+      "start": "  if(name==='navigate'||name==='navigate-detail'){",
+      "end": "  if(name==='resync'){",
+      "bytes": 3303,
+      "sha256": "4e90d5a3b1aa11ebfca65637bffa23a39a78978f8380f07fc454aaf045ca0475"
+    },
+    {
+      "name": "native-branch-switching",
+      "path": "packages/ui/runtime.ts",
+      "start": " private async switchBranch(",
+      "end": " private pickImport(",
+      "bytes": 2446,
+      "sha256": "894207b594718a4b3147d7747568fa645fea72d4efcb0356bc19536f6273982e"
+    }
+  ]
+}

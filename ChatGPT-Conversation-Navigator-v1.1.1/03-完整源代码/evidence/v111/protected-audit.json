@@ -1,0 +1,289 @@
+{
+  "version": "1.1.1",
+  "baseline": "v1.1.0",
+  "baselineArchiveSha256": "527a842d6b288796349665a8b6a6b6d0011f9994adde1b08cae3217437be96c6",
+  "changedNativeDiscovery": true,
+  "checks": [
+    {
+      "path": "packages/adapters/bridge.ts",
+      "sha256": "603b142fb9ffe2b9ece06608e190dcf14f8adb57a3d0da6ede4e11e1abc6d4db",
+      "actual": "603b142fb9ffe2b9ece06608e190dcf14f8adb57a3d0da6ede4e11e1abc6d4db",
+      "unchanged": true
+    },
+    {
+      "path": "packages/adapters/dom.ts",
+      "sha256": "a0d57ee2f01f060d374aaf25050c35a873e93fb9c14fd7fcf93de2aa93f5c146",
+      "actual": "a0d57ee2f01f060d374aaf25050c35a873e93fb9c14fd7fcf93de2aa93f5c146",
+      "unchanged": true
+    },
+    {
+      "path": "packages/adapters/navigation.ts",
+      "sha256": "392daa6f0269264afa04ebb522e5c6b65613641eea51fd88e826166b91a55ff3",
+      "actual": "392daa6f0269264afa04ebb522e5c6b65613641eea51fd88e826166b91a55ff3",
+      "unchanged": true
+    },
+    {
+      "path": "packages/adapters/page-world.ts",
+      "sha256": "1acb96a8aa3c95ebdc15fd3330c5e27dd1e4f02eede7ede00716d23c25395e2d",
+      "actual": "1acb96a8aa3c95ebdc15fd3330c5e27dd1e4f02eede7ede00716d23c25395e2d",
+      "unchanged": true
+    },
+    {
+      "path": "packages/core/import.ts",
+      "sha256": "853d65d76884631470258b49c2a6b4156fb3a0f3fc47c08a4b82ccfb1b30ecde",
+      "actual": "853d65d76884631470258b49c2a6b4156fb3a0f3fc47c08a4b82ccfb1b30ecde",
+      "unchanged": true
+    },
+    {
+      "path": "packages/core/index.ts",
+      "sha256": "a4df4c9dd2c8f320ca3f7e2a9d8220fafbbf22a2e3a1022c41e7a1025120e76a",
+      "actual": "a4df4c9dd2c8f320ca3f7e2a9d8220fafbbf22a2e3a1022c41e7a1025120e76a",
+      "unchanged": true
+    },
+    {
+      "path": "packages/core/types.ts",
+      "sha256": "e1864e2b1239917e5b0991fb1d1340862227ec12223efbc5fc3e6e8e81dcfec7",
+      "actual": "e1864e2b1239917e5b0991fb1d1340862227ec12223efbc5fc3e6e8e81dcfec7",
+      "unchanged": true
+    },
+    {
+      "path": "packages/core/views.ts",
+      "sha256": "e2cc8fbb070d172a89cdb25c0d1c147b5ce6ef66a06f8047604671fa172b9c1c",
+      "actual": "e2cc8fbb070d172a89cdb25c0d1c147b5ce6ef66a06f8047604671fa172b9c1c",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/asset-licenses.ts",
+      "sha256": "d7c95e5114431a9cf48c98761ecb7a73f09b2a9959c873070be2c7c8db8c8779",
+      "actual": "d7c95e5114431a9cf48c98761ecb7a73f09b2a9959c873070be2c7c8db8c8779",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/dom.ts",
+      "sha256": "95c89966fb904bd9cf95c1cfe3b0a94ed0a59636eeca88bd046f98c25bacb205",
+      "actual": "95c89966fb904bd9cf95c1cfe3b0a94ed0a59636eeca88bd046f98c25bacb205",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/epub.ts",
+      "sha256": "3d7916e3d68c7116ad4140bb14576c05005976666b5d7da66f279bb95ddba9fe",
+      "actual": "3d7916e3d68c7116ad4140bb14576c05005976666b5d7da66f279bb95ddba9fe",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/highlight.ts",
+      "sha256": "14e04292472359f5ec82e8d8a8975487d16c6157fdcd8fb293b148a2251a0996",
+      "actual": "14e04292472359f5ec82e8d8a8975487d16c6157fdcd8fb293b148a2251a0996",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/html.ts",
+      "sha256": "c2bb4649a48d300f452f35156254e27dca2531990f675808425de8ebf5d4dc25",
+      "actual": "c2bb4649a48d300f452f35156254e27dca2531990f675808425de8ebf5d4dc25",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/index.ts",
+      "sha256": "b7d42d116bd9607b27ea296288e1900467235c21ce43f72963b3510183266c5c",
+      "actual": "b7d42d116bd9607b27ea296288e1900467235c21ce43f72963b3510183266c5c",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/katex-css.ts",
+      "sha256": "3a341f13937fef4022c92a03552c618569f78fa5ad860ff5dc44978d7d1224f3",
+      "actual": "3a341f13937fef4022c92a03552c618569f78fa5ad860ff5dc44978d7d1224f3",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/markdown.ts",
+      "sha256": "dd90aa89a5254409655c892550b9970cbfdae419d6837257b4d356f7c9a79611",
+      "actual": "dd90aa89a5254409655c892550b9970cbfdae419d6837257b4d356f7c9a79611",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/math-report.ts",
+      "sha256": "d5fd8fa87ca5cffdabe51124cae83f4edbb74e83eb7cb8008babf3ab98a58ac2",
+      "actual": "d5fd8fa87ca5cffdabe51124cae83f4edbb74e83eb7cb8008babf3ab98a58ac2",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/math.ts",
+      "sha256": "0b76591290894936c799d704edb99cc8b8609d6a519504f4cae8bab525cb73b7",
+      "actual": "0b76591290894936c799d704edb99cc8b8609d6a519504f4cae8bab525cb73b7",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/notes.ts",
+      "sha256": "edf6f46fd2713931016c45793d9450e3c3e733dcccea0b3c99b387e5608cfd0e",
+      "actual": "edf6f46fd2713931016c45793d9450e3c3e733dcccea0b3c99b387e5608cfd0e",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/png.ts",
+      "sha256": "cb19be373eef2857d692ab3ae2c1e8743a91e68adf19a1ac581000b5f4b5d97c",
+      "actual": "cb19be373eef2857d692ab3ae2c1e8743a91e68adf19a1ac581000b5f4b5d97c",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/raster.ts",
+      "sha256": "f8efd1a01738e1ae1f33f3e3ee2236027eb1f9871e4020b90a0dbf52edea7992",
+      "actual": "f8efd1a01738e1ae1f33f3e3ee2236027eb1f9871e4020b90a0dbf52edea7992",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/resources.ts",
+      "sha256": "4263011c2181ce3122f0b72eb919e560a9930d4c237461237f2cc44fa6c14ffa",
+      "actual": "4263011c2181ce3122f0b72eb919e560a9930d4c237461237f2cc44fa6c14ffa",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/shared.ts",
+      "sha256": "6dde43c7f026800ad04ab670184529e9ec3d2bdecfe7ecc9f7c1dbe3c55ba9e8",
+      "actual": "6dde43c7f026800ad04ab670184529e9ec3d2bdecfe7ecc9f7c1dbe3c55ba9e8",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/table.ts",
+      "sha256": "653869e6f4eab1f8706ffe42a4a85b0bfadd7c7d094f6d8b0c56f055639cf184",
+      "actual": "653869e6f4eab1f8706ffe42a4a85b0bfadd7c7d094f6d8b0c56f055639cf184",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/tex.ts",
+      "sha256": "f1ead81c82a7029d3aaa22741a2c52325866f62ce4a594254f26ae37aac18b33",
+      "actual": "f1ead81c82a7029d3aaa22741a2c52325866f62ce4a594254f26ae37aac18b33",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/text.ts",
+      "sha256": "d89fbc036a6f0b2a846159d0ee1d466980f60442ade096030187a76901d5e262",
+      "actual": "d89fbc036a6f0b2a846159d0ee1d466980f60442ade096030187a76901d5e262",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/tree.ts",
+      "sha256": "90fa9d55e7c4205e22549414e8217e187be6ad3e1df20883c51739e1da692467",
+      "actual": "90fa9d55e7c4205e22549414e8217e187be6ad3e1df20883c51739e1da692467",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/word.ts",
+      "sha256": "ad39277983acdc9b1bc75f9a748f7b436113355dbdfc3645bab7ea7e1e0e4568",
+      "actual": "ad39277983acdc9b1bc75f9a748f7b436113355dbdfc3645bab7ea7e1e0e4568",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/xml.ts",
+      "sha256": "cf1790b961b46deffdd2c16f0586257fb2693815316d6e0dc16a42b0f538b51d",
+      "actual": "cf1790b961b46deffdd2c16f0586257fb2693815316d6e0dc16a42b0f538b51d",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/zip.ts",
+      "sha256": "71d1b281e3a769af70d0049e3163ae63b2c4f714837cce68a0f1f2b379cc13bf",
+      "actual": "71d1b281e3a769af70d0049e3163ae63b2c4f714837cce68a0f1f2b379cc13bf",
+      "unchanged": true
+    },
+    {
+      "path": "packages/navigation/index.ts",
+      "sha256": "b364589ba1a718fe923361c006659090a5830a3b2ca415f6386dc77fa4146eef",
+      "actual": "b364589ba1a718fe923361c006659090a5830a3b2ca415f6386dc77fa4146eef",
+      "unchanged": true
+    },
+    {
+      "path": "packages/storage/fingerprint.ts",
+      "sha256": "6f0751e352461c7043fa9a39ae5321d1f80e2148afb703bdef6a8a9dbe08bb75",
+      "actual": "6f0751e352461c7043fa9a39ae5321d1f80e2148afb703bdef6a8a9dbe08bb75",
+      "unchanged": true
+    },
+    {
+      "path": "packages/storage/index.ts",
+      "sha256": "1fcb07f35670ce4d57b90f403da55094499e9c282dcace61a3f7895f9b54d380",
+      "actual": "1fcb07f35670ce4d57b90f403da55094499e9c282dcace61a3f7895f9b54d380",
+      "unchanged": true
+    },
+    {
+      "path": "packages/storage/port.ts",
+      "sha256": "a38b7cfb3e2418565099c856300e78cd946753f6d482f293b8a7a2f6cce6e7bd",
+      "actual": "a38b7cfb3e2418565099c856300e78cd946753f6d482f293b8a7a2f6cce6e7bd",
+      "unchanged": true
+    },
+    {
+      "path": "packages/adapters/native-navigation.ts",
+      "name": "native helpers before discovery",
+      "start": null,
+      "end": "function findNativeNavigationLegacy(",
+      "sha256": "55793f3128efdac6ec3cdb3699face1d9fecc0190218e90fa2ef33d5c5c1b9f8",
+      "actual": "55793f3128efdac6ec3cdb3699face1d9fecc0190218e90fa2ef33d5c5c1b9f8",
+      "unchanged": true
+    },
+    {
+      "path": "packages/adapters/native-navigation.ts",
+      "name": "legacy discovery body (name normalized)",
+      "start": "function findNativeNavigationLegacy(",
+      "end": "/** Compatibility discovery",
+      "normalize": [
+        "function findNativeNavigationLegacy(",
+        "export function findNativeNavigation("
+      ],
+      "sha256": "2c00378f41c4c428818501e620061b4148eeea3793c4fe9a38fc8552e85bace3",
+      "actual": "2c00378f41c4c428818501e620061b4148eeea3793c4fe9a38fc8552e85bace3",
+      "unchanged": true
+    },
+    {
+      "path": "packages/adapters/native-navigation.ts",
+      "name": "direct dispatch, exact shell, history preparation, cancellation",
+      "start": "/** When there is no usable page API",
+      "end": null,
+      "sha256": "ff4690c0bbcee2c6657a0746c0385c17629d06ced55fc048b025c4162142211f",
+      "actual": "ff4690c0bbcee2c6657a0746c0385c17629d06ced55fc048b025c4162142211f",
+      "unchanged": true
+    },
+    {
+      "path": "packages/ui/runtime.ts",
+      "name": "native-engine-construction",
+      "start": "   this.nav=new NavigationEngine(",
+      "end": "\n",
+      "sha256": "efa676141d0c29435424a9280d901a4202b32863f12521f64ab8a26fdd71d776",
+      "actual": "efa676141d0c29435424a9280d901a4202b32863f12521f64ab8a26fdd71d776",
+      "unchanged": true
+    },
+    {
+      "path": "packages/ui/runtime.ts",
+      "name": "verified-navigation-actions",
+      "start": "  if(name==='navigate'||name==='navigate-detail'){",
+      "end": "  if(name==='resync'){",
+      "sha256": "4e90d5a3b1aa11ebfca65637bffa23a39a78978f8380f07fc454aaf045ca0475",
+      "actual": "4e90d5a3b1aa11ebfca65637bffa23a39a78978f8380f07fc454aaf045ca0475",
+      "unchanged": true
+    },
+    {
+      "path": "packages/ui/runtime.ts",
+      "name": "native-branch-switching",
+      "start": " private async switchBranch(",
+      "end": " private pickImport(",
+      "sha256": "894207b594718a4b3147d7747568fa645fea72d4efcb0356bc19536f6273982e",
+      "actual": "894207b594718a4b3147d7747568fa645fea72d4efcb0356bc19536f6273982e",
+      "unchanged": true
+    },
+    {
+      "path": "packages/ui/final-presentation.ts",
+      "name": "native-top-layer-dialog",
+      "start": " proto.dialog=function(",
+      "end": " proto.closeModal=function(",
+      "sha256": "aefecac97e551aa9d35b79a1fddfda03e18f9200ab05f66886b4f1c31a7681ab",
+      "actual": "aefecac97e551aa9d35b79a1fddfda03e18f9200ab05f66886b4f1c31a7681ab",
+      "unchanged": true
+    },
+    {
+      "path": "packages/ui/final-presentation.ts",
+      "name": "close-and-restore-focus-without-scroll",
+      "start": " proto.closeModal=function(",
+      "end": " proto.toast=function(",
+      "sha256": "4945b75245896178adae38839765964ee77b56d36176b5a7326c07cdf9c6ed47",
+      "actual": "4945b75245896178adae38839765964ee77b56d36176b5a7326c07cdf9c6ed47",
+      "unchanged": true
+    }
+  ],
+  "passed": true
+}

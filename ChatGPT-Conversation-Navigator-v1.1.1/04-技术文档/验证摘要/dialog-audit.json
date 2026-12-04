@@ -1,0 +1,33 @@
+{
+  "version": "1.1.0",
+  "baseline": "ChatGPT Conversation Navigator v1.0.6",
+  "baselineArchiveSha256": "7f6aada5d3e118325d6d8dc4ada4fd8eb825c95fdec956638b495dfc99f6d834",
+  "generatedAt": "2026-12-04T05:53:14.015Z",
+  "passed": true,
+  "checks": [
+    {
+      "path": "packages/ui/final-presentation.ts",
+      "name": "native-top-layer-dialog",
+      "bytes": 1345,
+      "baselineSha256": "aefecac97e551aa9d35b79a1fddfda03e18f9200ab05f66886b4f1c31a7681ab",
+      "currentSha256": "aefecac97e551aa9d35b79a1fddfda03e18f9200ab05f66886b4f1c31a7681ab",
+      "unchanged": true
+    },
+    {
+      "path": "packages/ui/final-presentation.ts",
+      "name": "close-and-restore-focus-without-scroll",
+      "bytes": 327,
+      "baselineSha256": "4945b75245896178adae38839765964ee77b56d36176b5a7326c07cdf9c6ed47",
+      "currentSha256": "4945b75245896178adae38839765964ee77b56d36176b5a7326c07cdf9c6ed47",
+      "unchanged": true
+    }
+  ],
+  "coverage": [
+    "HTMLDialogElement.showModal()",
+    "native top-layer backdrop",
+    "Escape and outside-click handling",
+    "close lifecycle",
+    "focus restoration with preventScroll"
+  ],
+  "interpretation": "Both dialog implementation blocks exactly match the supplied v1.0.6 source bytes. Runtime :modal membership and responsive bounds are separately exercised in browser tests."
+}

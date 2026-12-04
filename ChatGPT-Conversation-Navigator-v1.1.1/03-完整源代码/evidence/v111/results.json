@@ -1,0 +1,282 @@
+{
+  "scope": "Instrumented copies of the actual v1.1.1 release bundles; synthetic page and committed React facades in Chromium; no live account",
+  "checks": [
+    {
+      "name": "baseline reproduced: API missing getRowElement",
+      "status": "passed",
+      "ms": 2664,
+      "evidence": "cached"
+    },
+    {
+      "name": "baseline reproduced: nested native facade",
+      "status": "passed",
+      "ms": 2489,
+      "evidence": "cached"
+    },
+    {
+      "name": "existing native list: 10k messages, far jumps",
+      "status": "passed",
+      "ms": 525,
+      "evidence": {
+        "durationMs": [
+          74,
+          67,
+          72,
+          73
+        ],
+        "dispatches": 4,
+        "probeWrites": 0
+      }
+    },
+    {
+      "name": "older list with no getRowElement",
+      "status": "passed",
+      "ms": 409,
+      "evidence": {
+        "durationMs": [
+          68,
+          63,
+          65
+        ],
+        "dispatches": 3,
+        "probeWrites": 0
+      }
+    },
+    {
+      "name": "nested facade, exact assistant and user IDs",
+      "status": "passed",
+      "ms": 399,
+      "evidence": {
+        "durationMs": [
+          69,
+          64,
+          64
+        ],
+        "dispatches": 3,
+        "probeWrites": 0
+      }
+    },
+    {
+      "name": "layout in owner hook with actual UUID keys",
+      "status": "passed",
+      "ms": 388,
+      "evidence": {
+        "durationMs": [
+          68,
+          64,
+          63
+        ],
+        "dispatches": 3,
+        "probeWrites": 0
+      }
+    },
+    {
+      "name": "committed sibling entries / owner facade",
+      "status": "passed",
+      "ms": 367,
+      "evidence": {
+        "durationMs": [
+          68,
+          63
+        ],
+        "dispatches": 2,
+        "probeWrites": 0
+      }
+    },
+    {
+      "name": "wrong conversation rejected",
+      "status": "passed",
+      "ms": 2526,
+      "evidence": "cached"
+    },
+    {
+      "name": "ambiguous facade rejected",
+      "status": "passed",
+      "ms": 2465,
+      "evidence": "cached"
+    },
+    {
+      "name": "no API no movement",
+      "status": "passed",
+      "ms": 2531,
+      "evidence": "cached"
+    },
+    {
+      "name": "old conversation history prewarm shared with click",
+      "status": "passed",
+      "ms": 831,
+      "evidence": {
+        "status": "verified",
+        "strategy": "native-direct",
+        "nodeId": "00000000-0000-4000-8000-000000000004",
+        "detail": "原生直接跳转已定位并校验目标消息 · 闪烁高亮",
+        "attempts": 1,
+        "durationMs": 237
+      }
+    },
+    {
+      "name": "rapid clicks cancel stale native request",
+      "status": "passed",
+      "ms": 471,
+      "evidence": [
+        "cancelled",
+        "verified"
+      ]
+    },
+    {
+      "name": "wrong mount cannot falsely verify",
+      "status": "passed",
+      "ms": 698,
+      "evidence": {
+        "status": "cached",
+        "strategy": "cache-preview",
+        "nodeId": "00000000-0000-4000-8000-000000000012",
+        "detail": "原网页未确认目标；已停止跳转，不进行滚动搜索。可点消息右侧 ⋯ 查看缓存。",
+        "attempts": 1,
+        "durationMs": 473
+      }
+    },
+    {
+      "name": "missing native layout UUID never guessed",
+      "status": "passed",
+      "ms": 2464,
+      "evidence": {
+        "status": "cached",
+        "strategy": "cache-preview",
+        "nodeId": "00000000-0000-4000-8000-000000000012",
+        "detail": "原网页未确认目标；已停止跳转，不进行滚动搜索。可点消息右侧 ⋯ 查看缓存。",
+        "attempts": 1,
+        "durationMs": 2274
+      }
+    },
+    {
+      "name": "theme synchronization across status changes",
+      "status": "passed",
+      "ms": 426,
+      "evidence": {
+        "darkAndLight": true
+      }
+    },
+    {
+      "name": "userscript native compatibility",
+      "status": "passed",
+      "ms": 454,
+      "evidence": {
+        "durationMs": [
+          70,
+          64,
+          66
+        ],
+        "dispatches": 3,
+        "probeWrites": 0
+      }
+    },
+    {
+      "name": "5 ticks centered, 10 ticks fixed spacing",
+      "status": "passed",
+      "ms": 639,
+      "evidence": {
+        "before": {
+          "top": 382.5,
+          "height": 35,
+          "center": 400,
+          "count": 5,
+          "pitch": 7,
+          "viewport": 800,
+          "range": "1–5\n5"
+        },
+        "after": {
+          "top": 365,
+          "height": 70,
+          "center": 400,
+          "count": 10,
+          "pitch": 7,
+          "viewport": 800,
+          "range": "1–10\n10"
+        }
+      }
+    },
+    {
+      "name": "53 question ticks compact",
+      "status": "passed",
+      "ms": 419,
+      "evidence": {
+        "top": 214.5,
+        "height": 371,
+        "center": 400,
+        "count": 53,
+        "pitch": 7,
+        "viewport": 800,
+        "range": "1–53\n53"
+      }
+    },
+    {
+      "name": "10k conversation virtualized, hidden directory not redrawn",
+      "status": "passed",
+      "ms": 1065,
+      "evidence": {
+        "initial": {
+          "top": 172.5,
+          "height": 455,
+          "center": 400,
+          "count": 65,
+          "pitch": 7,
+          "viewport": 800,
+          "range": "1–65\n5000"
+        },
+        "afterWheel": {
+          "top": 172.5,
+          "height": 455,
+          "center": 400,
+          "count": 65,
+          "pitch": 7,
+          "viewport": 800,
+          "range": "14–78\n5000"
+        },
+        "hiddenDirectoryMutations": 0
+      }
+    },
+    {
+      "name": "directory click dispatches existing verified engine",
+      "status": "passed",
+      "ms": 452,
+      "evidence": {
+        "status": "verified",
+        "strategy": "native-direct",
+        "nodeId": "00000000-0000-4000-8000-000000000008",
+        "detail": "原生直接跳转已定位并校验目标消息 · 闪烁高亮",
+        "attempts": 1,
+        "durationMs": 69
+      }
+    },
+    {
+      "name": "timeline click dispatches existing verified engine",
+      "status": "passed",
+      "ms": 534,
+      "evidence": {
+        "status": "verified",
+        "strategy": "native-direct",
+        "nodeId": "00000000-0000-4000-8000-000000000008",
+        "detail": "原生直接跳转已定位并校验目标消息 · 闪烁高亮",
+        "attempts": 1,
+        "durationMs": 69
+      }
+    },
+    {
+      "name": "short viewport compact rail",
+      "status": "passed",
+      "ms": 430,
+      "evidence": {
+        "top": 162.5,
+        "height": 35,
+        "center": 180,
+        "count": 5,
+        "pitch": 7,
+        "viewport": 360,
+        "range": "1–5\n5"
+      }
+    }
+  ],
+  "pageErrors": [],
+  "browser": "144.0.7559.96"
+}

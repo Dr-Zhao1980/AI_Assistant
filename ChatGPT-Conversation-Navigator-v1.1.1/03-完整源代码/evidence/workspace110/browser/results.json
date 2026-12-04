@@ -1,0 +1,722 @@
+{
+  "browser": "158.0.8127.0",
+  "scope": "Actual v1.1.0 UI source, real NavigatorRuntime and IndexedDB. Synthetic same-origin ChatGPT HTTP; native-sidepanel CSS is simulated, not an Edge installation.",
+  "checks": [
+    {
+      "name": "Expanded controls, independent shadow styles and visible manual scan",
+      "status": "passed",
+      "ms": 143,
+      "detail": {
+        "x": 1136,
+        "y": 16,
+        "width": 352,
+        "height": 868,
+        "right": 1488,
+        "bottom": 884,
+        "scrollWidth": 350,
+        "clientWidth": 350,
+        "scrollHeight": 866,
+        "clientHeight": 866
+      }
+    },
+    {
+      "name": "Alt+Shift+1/2/3 selects all three modes and minimized capsule is small",
+      "status": "passed",
+      "ms": 499,
+      "detail": {
+        "x": 1466,
+        "y": 342,
+        "width": 30,
+        "height": 46,
+        "right": 1496,
+        "bottom": 388,
+        "scrollWidth": 28,
+        "clientWidth": 28,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      }
+    },
+    {
+      "name": "Timeline fish-eye has graded neighbours and transform-only geometry",
+      "status": "passed",
+      "ms": 273,
+      "detail": {
+        "detail": [
+          {
+            "index": 14,
+            "x": 1.102,
+            "y": 1.035,
+            "width": 14,
+            "height": 2
+          },
+          {
+            "index": 15,
+            "x": 1.798,
+            "y": 1.273,
+            "width": 14,
+            "height": 2
+          },
+          {
+            "index": 16,
+            "x": 2.665,
+            "y": 1.569,
+            "width": 14,
+            "height": 2
+          },
+          {
+            "index": 17,
+            "x": 3.05,
+            "y": 1.7,
+            "width": 14,
+            "height": 2
+          },
+          {
+            "index": 18,
+            "x": 2.663,
+            "y": 1.568,
+            "width": 14,
+            "height": 2
+          },
+          {
+            "index": 19,
+            "x": 1.795,
+            "y": 1.272,
+            "width": 14,
+            "height": 2
+          },
+          {
+            "index": 20,
+            "x": 1.101,
+            "y": 1.034,
+            "width": 14,
+            "height": 2
+          }
+        ],
+        "preview": {
+          "x": 1148,
+          "y": 287.28125,
+          "width": 296,
+          "height": 144.28125,
+          "right": 1444,
+          "bottom": 431.5625,
+          "scrollWidth": 294,
+          "clientWidth": 294,
+          "scrollHeight": 142,
+          "clientHeight": 142
+        }
+      }
+    },
+    {
+      "name": "Preview bookmark writes through existing annotation action and displays a marker",
+      "status": "passed",
+      "ms": 41,
+      "detail": {
+        "bookmarkPersisted": true
+      }
+    },
+    {
+      "name": "Tick click invokes unchanged NavigationEngine.navigate exactly once and verifies mounted identity",
+      "status": "passed",
+      "ms": 375,
+      "detail": {
+        "calls": [
+          "00000000-0000-4000-8000-000000000000"
+        ],
+        "positionCalls": [
+          {
+            "top": 76.734375,
+            "behavior": "instant"
+          }
+        ],
+        "last": {
+          "status": "verified",
+          "strategy": "identity",
+          "attempts": 0,
+          "durationMs": 127,
+          "nativeOutcome": ""
+        },
+        "selected": "00000000-0000-4000-8000-000000000000"
+      }
+    },
+    {
+      "name": "Fish-eye rebounds on pointer leave and preview closes",
+      "status": "passed",
+      "ms": 521,
+      "detail": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Timeline mode and bookmark survive a full document reload",
+      "status": "passed",
+      "ms": 126,
+      "detail": {
+        "mode": "timeline",
+        "bookmark": true
+      }
+    },
+    {
+      "name": "Minimized vertical drag is persisted without triggering expansion",
+      "status": "passed",
+      "ms": 561,
+      "detail": {
+        "mode": "minimized",
+        "bubbleY": 0.5588888888888889,
+        "saved": 0.5588888888888889
+      }
+    },
+    {
+      "name": "Timeline 10,000-message rendering stays bounded and wheel/keys do not move main content",
+      "status": "passed",
+      "ms": 2729,
+      "detail": {
+        "total": 91,
+        "ariaSize": "10000",
+        "tail": "10000",
+        "firstAfterWheel": "19",
+        "scrollBefore": 77,
+        "scrollAfter": 77
+      }
+    },
+    {
+      "name": "Hover animation cadence and layout counters remain bounded on 10,000 messages",
+      "status": "passed",
+      "ms": 1244,
+      "detail": {
+        "frameCount": 59,
+        "frameMedianMs": 16.699999999999818,
+        "frameP95Ms": 16.799999999999727,
+        "handlerMaxMs": 0.19999999995343387,
+        "handlerAverageMs": 0.06666666667054717,
+        "layoutCountDelta": 0,
+        "recalcStyleCountDelta": 59
+      }
+    },
+    {
+      "name": "ChatGPT light/dark root theme follows automatically",
+      "status": "passed",
+      "ms": 119,
+      "detail": {
+        "light": true,
+        "dark": true
+      }
+    },
+    {
+      "name": "Responsive 1504x900 light: panel, timeline, preview and top-layer export",
+      "status": "passed",
+      "ms": 1435,
+      "detail": {
+        "panel": {
+          "x": 1136,
+          "y": 16,
+          "width": 352,
+          "height": 868,
+          "right": 1488,
+          "bottom": 884,
+          "scrollWidth": 350,
+          "clientWidth": 350,
+          "scrollHeight": 866,
+          "clientHeight": 866
+        },
+        "timeline": {
+          "x": 1454,
+          "y": 108,
+          "width": 42,
+          "height": 684,
+          "right": 1496,
+          "bottom": 792,
+          "scrollWidth": 42,
+          "clientWidth": 42,
+          "scrollHeight": 684,
+          "clientHeight": 684
+        },
+        "preview": {
+          "x": 1148,
+          "y": 140.109375,
+          "width": 296,
+          "height": 148.28125,
+          "right": 1444,
+          "bottom": 288.390625,
+          "scrollWidth": 294,
+          "clientWidth": 294,
+          "scrollHeight": 146,
+          "clientHeight": 146
+        },
+        "modal": {
+          "x": 342,
+          "y": 22.5,
+          "width": 820,
+          "height": 855,
+          "right": 1162,
+          "bottom": 877.5,
+          "scrollWidth": 818,
+          "clientWidth": 818,
+          "scrollHeight": 853,
+          "clientHeight": 853
+        },
+        "modalOnTop": true,
+        "settledVisual": {
+          "opacity": "1",
+          "filter": "none",
+          "color": "rgb(33, 59, 55)",
+          "background": "rgba(249, 252, 251, 0.91)",
+          "runningAnimations": 0
+        }
+      }
+    },
+    {
+      "name": "Responsive 1504x900 dark: panel, timeline, preview and top-layer export",
+      "status": "passed",
+      "ms": 1346,
+      "detail": {
+        "panel": {
+          "x": 1136,
+          "y": 16,
+          "width": 352,
+          "height": 868,
+          "right": 1488,
+          "bottom": 884,
+          "scrollWidth": 350,
+          "clientWidth": 350,
+          "scrollHeight": 866,
+          "clientHeight": 866
+        },
+        "timeline": {
+          "x": 1454,
+          "y": 108,
+          "width": 42,
+          "height": 684,
+          "right": 1496,
+          "bottom": 792,
+          "scrollWidth": 42,
+          "clientWidth": 42,
+          "scrollHeight": 684,
+          "clientHeight": 684
+        },
+        "preview": {
+          "x": 1148,
+          "y": 140.109375,
+          "width": 296,
+          "height": 148.28125,
+          "right": 1444,
+          "bottom": 288.390625,
+          "scrollWidth": 294,
+          "clientWidth": 294,
+          "scrollHeight": 146,
+          "clientHeight": 146
+        },
+        "modal": {
+          "x": 342,
+          "y": 22.5,
+          "width": 820,
+          "height": 855,
+          "right": 1162,
+          "bottom": 877.5,
+          "scrollWidth": 818,
+          "clientWidth": 818,
+          "scrollHeight": 853,
+          "clientHeight": 853
+        },
+        "modalOnTop": true,
+        "settledVisual": {
+          "opacity": "1",
+          "filter": "none",
+          "color": "rgb(232, 234, 237)",
+          "background": "rgba(25, 34, 33, 0.93)",
+          "runningAnimations": 0
+        }
+      }
+    },
+    {
+      "name": "Responsive 375x600 light: panel, timeline, preview and top-layer export",
+      "status": "passed",
+      "ms": 1063,
+      "detail": {
+        "panel": {
+          "x": 15,
+          "y": 8,
+          "width": 352,
+          "height": 584,
+          "right": 367,
+          "bottom": 592,
+          "scrollWidth": 350,
+          "clientWidth": 350,
+          "scrollHeight": 582,
+          "clientHeight": 582
+        },
+        "timeline": {
+          "x": 325,
+          "y": 24,
+          "width": 42,
+          "height": 552,
+          "right": 367,
+          "bottom": 576,
+          "scrollWidth": 42,
+          "clientWidth": 42,
+          "scrollHeight": 552,
+          "clientHeight": 552
+        },
+        "preview": {
+          "x": 19,
+          "y": 56.15625,
+          "width": 296,
+          "height": 148.28125,
+          "right": 315,
+          "bottom": 204.4375,
+          "scrollWidth": 294,
+          "clientWidth": 294,
+          "scrollHeight": 146,
+          "clientHeight": 146
+        },
+        "modal": {
+          "x": 8,
+          "y": 8,
+          "width": 359,
+          "height": 584,
+          "right": 367,
+          "bottom": 592,
+          "scrollWidth": 357,
+          "clientWidth": 357,
+          "scrollHeight": 582,
+          "clientHeight": 582
+        },
+        "modalOnTop": true,
+        "settledVisual": {
+          "opacity": "1",
+          "filter": "none",
+          "color": "rgb(33, 59, 55)",
+          "background": "rgba(249, 252, 251, 0.91)",
+          "runningAnimations": 0
+        }
+      }
+    },
+    {
+      "name": "Responsive 375x600 dark: panel, timeline, preview and top-layer export",
+      "status": "passed",
+      "ms": 1089,
+      "detail": {
+        "panel": {
+          "x": 15,
+          "y": 8,
+          "width": 352,
+          "height": 584,
+          "right": 367,
+          "bottom": 592,
+          "scrollWidth": 350,
+          "clientWidth": 350,
+          "scrollHeight": 582,
+          "clientHeight": 582
+        },
+        "timeline": {
+          "x": 325,
+          "y": 24,
+          "width": 42,
+          "height": 552,
+          "right": 367,
+          "bottom": 576,
+          "scrollWidth": 42,
+          "clientWidth": 42,
+          "scrollHeight": 552,
+          "clientHeight": 552
+        },
+        "preview": {
+          "x": 19,
+          "y": 56.15625,
+          "width": 296,
+          "height": 148.28125,
+          "right": 315,
+          "bottom": 204.4375,
+          "scrollWidth": 294,
+          "clientWidth": 294,
+          "scrollHeight": 146,
+          "clientHeight": 146
+        },
+        "modal": {
+          "x": 8,
+          "y": 8,
+          "width": 359,
+          "height": 584,
+          "right": 367,
+          "bottom": 592,
+          "scrollWidth": 357,
+          "clientWidth": 357,
+          "scrollHeight": 582,
+          "clientHeight": 582
+        },
+        "modalOnTop": true,
+        "settledVisual": {
+          "opacity": "1",
+          "filter": "none",
+          "color": "rgb(232, 234, 237)",
+          "background": "rgba(25, 34, 33, 0.93)",
+          "runningAnimations": 0
+        }
+      }
+    },
+    {
+      "name": "Responsive 320x300 light: panel, timeline, preview and top-layer export",
+      "status": "passed",
+      "ms": 1204,
+      "detail": {
+        "panel": {
+          "x": 8,
+          "y": 8,
+          "width": 304,
+          "height": 284,
+          "right": 312,
+          "bottom": 292,
+          "scrollWidth": 302,
+          "clientWidth": 302,
+          "scrollHeight": 393,
+          "clientHeight": 282
+        },
+        "timeline": {
+          "x": 270,
+          "y": 24,
+          "width": 42,
+          "height": 252,
+          "right": 312,
+          "bottom": 276,
+          "scrollWidth": 42,
+          "clientWidth": 42,
+          "scrollHeight": 252,
+          "clientHeight": 252
+        },
+        "preview": {
+          "x": 10,
+          "y": 8,
+          "width": 250,
+          "height": 169.875,
+          "right": 260,
+          "bottom": 177.875,
+          "scrollWidth": 248,
+          "clientWidth": 248,
+          "scrollHeight": 168,
+          "clientHeight": 168
+        },
+        "modal": {
+          "x": 8,
+          "y": 8,
+          "width": 304,
+          "height": 284,
+          "right": 312,
+          "bottom": 292,
+          "scrollWidth": 302,
+          "clientWidth": 302,
+          "scrollHeight": 282,
+          "clientHeight": 282
+        },
+        "modalOnTop": true,
+        "settledVisual": {
+          "opacity": "1",
+          "filter": "none",
+          "color": "rgb(33, 59, 55)",
+          "background": "rgba(249, 252, 251, 0.91)",
+          "runningAnimations": 0
+        }
+      }
+    },
+    {
+      "name": "Responsive 320x300 dark: panel, timeline, preview and top-layer export",
+      "status": "passed",
+      "ms": 1025,
+      "detail": {
+        "panel": {
+          "x": 8,
+          "y": 8,
+          "width": 304,
+          "height": 284,
+          "right": 312,
+          "bottom": 292,
+          "scrollWidth": 302,
+          "clientWidth": 302,
+          "scrollHeight": 393,
+          "clientHeight": 282
+        },
+        "timeline": {
+          "x": 270,
+          "y": 24,
+          "width": 42,
+          "height": 252,
+          "right": 312,
+          "bottom": 276,
+          "scrollWidth": 42,
+          "clientWidth": 42,
+          "scrollHeight": 252,
+          "clientHeight": 252
+        },
+        "preview": {
+          "x": 10,
+          "y": 8,
+          "width": 250,
+          "height": 169.875,
+          "right": 260,
+          "bottom": 177.875,
+          "scrollWidth": 248,
+          "clientWidth": 248,
+          "scrollHeight": 168,
+          "clientHeight": 168
+        },
+        "modal": {
+          "x": 8,
+          "y": 8,
+          "width": 304,
+          "height": 284,
+          "right": 312,
+          "bottom": 292,
+          "scrollWidth": 302,
+          "clientWidth": 302,
+          "scrollHeight": 282,
+          "clientHeight": 282
+        },
+        "modalOnTop": true,
+        "settledVisual": {
+          "opacity": "1",
+          "filter": "none",
+          "color": "rgb(232, 234, 237)",
+          "background": "rgba(25, 34, 33, 0.93)",
+          "runningAnimations": 0
+        }
+      }
+    },
+    {
+      "name": "Responsive 310x480 light native-style: panel, timeline, preview and top-layer export",
+      "status": "passed",
+      "ms": 1051,
+      "detail": {
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 310,
+          "height": 480,
+          "right": 310,
+          "bottom": 480,
+          "scrollWidth": 310,
+          "clientWidth": 310,
+          "scrollHeight": 480,
+          "clientHeight": 480
+        },
+        "timeline": {
+          "x": 260,
+          "y": 24,
+          "width": 42,
+          "height": 432,
+          "right": 302,
+          "bottom": 456,
+          "scrollWidth": 42,
+          "clientWidth": 42,
+          "scrollHeight": 432,
+          "clientHeight": 432
+        },
+        "preview": {
+          "x": 10,
+          "y": 56.21875,
+          "width": 240,
+          "height": 165.875,
+          "right": 250,
+          "bottom": 222.09375,
+          "scrollWidth": 238,
+          "clientWidth": 238,
+          "scrollHeight": 164,
+          "clientHeight": 164
+        },
+        "modal": {
+          "x": 8,
+          "y": 8,
+          "width": 294,
+          "height": 464,
+          "right": 302,
+          "bottom": 472,
+          "scrollWidth": 292,
+          "clientWidth": 292,
+          "scrollHeight": 462,
+          "clientHeight": 462
+        },
+        "modalOnTop": true,
+        "settledVisual": {
+          "opacity": "1",
+          "filter": "none",
+          "color": "rgb(33, 59, 55)",
+          "background": "rgba(249, 252, 251, 0.91)",
+          "runningAnimations": 0
+        }
+      }
+    },
+    {
+      "name": "Responsive 310x480 dark native-style: panel, timeline, preview and top-layer export",
+      "status": "passed",
+      "ms": 982,
+      "detail": {
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 310,
+          "height": 480,
+          "right": 310,
+          "bottom": 480,
+          "scrollWidth": 310,
+          "clientWidth": 310,
+          "scrollHeight": 480,
+          "clientHeight": 480
+        },
+        "timeline": {
+          "x": 260,
+          "y": 24,
+          "width": 42,
+          "height": 432,
+          "right": 302,
+          "bottom": 456,
+          "scrollWidth": 42,
+          "clientWidth": 42,
+          "scrollHeight": 432,
+          "clientHeight": 432
+        },
+        "preview": {
+          "x": 10,
+          "y": 56.21875,
+          "width": 240,
+          "height": 165.875,
+          "right": 250,
+          "bottom": 222.09375,
+          "scrollWidth": 238,
+          "clientWidth": 238,
+          "scrollHeight": 164,
+          "clientHeight": 164
+        },
+        "modal": {
+          "x": 8,
+          "y": 8,
+          "width": 294,
+          "height": 464,
+          "right": 302,
+          "bottom": 472,
+          "scrollWidth": 292,
+          "clientWidth": 292,
+          "scrollHeight": 462,
+          "clientHeight": 462
+        },
+        "modalOnTop": true,
+        "settledVisual": {
+          "opacity": "1",
+          "filter": "none",
+          "color": "rgb(232, 234, 237)",
+          "background": "rgba(25, 34, 33, 0.93)",
+          "runningAnimations": 0
+        }
+      }
+    },
+    {
+      "name": "Reduced-motion preference disables workspace transitions",
+      "status": "passed",
+      "ms": 151,
+      "detail": {
+        "transition": "0s",
+        "animation": "none"
+      }
+    }
+  ],
+  "pageErrors": [],
+  "finishedAt": "2026-12-04T05:51:13.958Z",
+  "passed": true
+}

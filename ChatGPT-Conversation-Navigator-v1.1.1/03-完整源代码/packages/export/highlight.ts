@@ -1,0 +1,8 @@
+import { escapeHTML } from './shared';
+/** Small deterministic lexical highlighter. No executable grammar or remote assets. */
+export function highlightCode(text:string,language:string):string {
+ const lang=language.toLowerCase();if(!/^(?:js|javascript|ts|typescript|jsx|tsx|json|python|py|java|c|cpp|csharp|cs|go|rust|rs|ruby|rb|bash|sh|shell|sql|css|html|xml|yaml|yml|latex|tex)$/.test(lang))return escapeHTML(text);
+ const pattern=/(\/\*[\s\S]*?\*\/|\/\/[^\n]*|(?:^|(?<=\n))[ \t]*#[^\n]*|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|`(?:\\.|[^`\\])*`|\b(?:async|await|break|case|catch|class|const|continue|def|del|do|else|enum|except|export|extends|false|finally|for|from|function|if|import|in|interface|lambda|let|match|new|null|None|of|pass|print|private|public|raise|return|self|static|struct|super|switch|this|throw|true|try|type|typeof|var|void|while|with|yield|SELECT|FROM|WHERE|JOIN|AND|OR|INSERT|UPDATE|CREATE|TABLE)\b|\b\d+(?:\.\d+)?(?:e[+-]?\d+)?\b)/g;
+ let result='',last=0;for(const match of text.matchAll(pattern)){const index=match.index!,s=match[0];result+=escapeHTML(text.slice(last,index));const cls=/^(?:\/[/\*]|\s*#)/.test(s)?'comment':/^["'`]/.test(s)?'string':/^\d/.test(s)?'number':'keyword';result+=`<span class="syntax-${cls}">${escapeHTML(s)}</span>`;last=index+s.length;}return result+escapeHTML(text.slice(last));
+}
+export const HIGHLIGHT_CSS='.syntax-keyword{color:#8546ad;font-weight:600}.syntax-string{color:#21724b}.syntax-number{color:#bd5d1e}.syntax-comment{color:#697786;font-style:italic}.dark .syntax-keyword{color:#cfadff}.dark .syntax-string{color:#a4dca2}.dark .syntax-number{color:#f1b780}.dark .syntax-comment{color:#9aa7b3}';

@@ -1,0 +1,370 @@
+{
+  "browser": "158.0.8127.0",
+  "scope": "actual source compiled by esbuild; real Chromium DOM and IndexedDB; synthetic same-origin ChatGPT HTTP only",
+  "checks": [
+    {
+      "name": "manual scan button uses top-layer modal and makes no history-list request before Start",
+      "status": "passed",
+      "ms": 94,
+      "detail": {
+        "x": 310,
+        "y": 264.703125,
+        "width": 820,
+        "height": 380.578125
+      }
+    },
+    {
+      "name": "full scan through UI persists cursor, archive and project mappings and preserves current branch/bookmark",
+      "status": "passed",
+      "ms": 861,
+      "detail": {
+        "rows": [
+          "archived",
+          "current",
+          "history1",
+          "history2",
+          "project"
+        ],
+        "path": [
+          "q",
+          "a2"
+        ],
+        "before": [
+          "q",
+          "a2"
+        ],
+        "bookmark": true,
+        "note": "保留 v1.0.6 风格的本地批注",
+        "hiddenBranch": true,
+        "positionWrites": 0,
+        "url": "https://chatgpt.com/c/current",
+        "beforeUrl": "https://chatgpt.com/c/current",
+        "status": {
+          "running": false,
+          "found": 5,
+          "completed": 5,
+          "nodes": 20,
+          "detail": "扫描完成：成功读取 5 个会话，共 20 个节点。",
+          "warning": ""
+        }
+      }
+    },
+    {
+      "name": "rerun keeps annotations and does not duplicate stored nodes",
+      "status": "passed",
+      "ms": 262,
+      "detail": {
+        "before": {
+          "conversations": 5,
+          "messages": 15,
+          "branches": 10,
+          "bytes": 7813,
+          "revisions": 0,
+          "revisionBytes": 0
+        },
+        "after": {
+          "conversations": 5,
+          "messages": 15,
+          "branches": 10,
+          "bytes": 7813,
+          "revisions": 0,
+          "revisionBytes": 0
+        }
+      }
+    },
+    {
+      "name": "Cancel button stops a pending mapping and keeps completed caches",
+      "status": "passed",
+      "ms": 1051,
+      "detail": {
+        "cachedConversations": 5
+      }
+    },
+    {
+      "name": "structured API unavailable reports bounded DOM fallback without overwriting complete branches",
+      "status": "passed",
+      "ms": 85,
+      "detail": {
+        "current": "complete",
+        "cached": "complete",
+        "alt": true,
+        "bookmark": true,
+        "writes": 0,
+        "warning": "结构化接口暂不可用。仅补充当前已挂载消息，未移动网页、未声称已扫描全部历史；原有完整分支缓存保持。"
+      }
+    },
+    {
+      "name": "diagnostics/protocol never contain the synthetic auth token or raw account selector",
+      "status": "passed",
+      "ms": 4,
+      "detail": {
+        "clean": true
+      }
+    }
+  ],
+  "pageErrors": [],
+  "requests": [
+    {
+      "path": "/c/current",
+      "query": {},
+      "method": "GET"
+    },
+    {
+      "path": "/api/auth/session",
+      "query": {},
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/conversation/current",
+      "query": {},
+      "method": "GET"
+    },
+    {
+      "path": "/api/auth/session",
+      "query": {},
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/conversations",
+      "query": {
+        "limit": "100",
+        "offset": "0",
+        "is_archived": "false",
+        "order": "updated"
+      },
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/conversations",
+      "query": {
+        "limit": "100",
+        "offset": "0",
+        "is_archived": "false",
+        "order": "updated",
+        "cursor": "second-page"
+      },
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/conversations",
+      "query": {
+        "limit": "100",
+        "offset": "0",
+        "is_archived": "true",
+        "order": "updated"
+      },
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/gizmos/snorlax/sidebar",
+      "query": {
+        "conversations_per_gizmo": "0"
+      },
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/gizmos/g-p-fixture/conversations",
+      "query": {
+        "limit": "50",
+        "cursor": "0"
+      },
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/conversation/current",
+      "query": {},
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/conversation/history1",
+      "query": {},
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/conversation/history2",
+      "query": {},
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/conversation/archived",
+      "query": {},
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/conversation/project",
+      "query": {},
+      "method": "GET"
+    },
+    {
+      "path": "/api/auth/session",
+      "query": {},
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/conversations",
+      "query": {
+        "limit": "100",
+        "offset": "0",
+        "is_archived": "false",
+        "order": "updated"
+      },
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/conversations",
+      "query": {
+        "limit": "100",
+        "offset": "0",
+        "is_archived": "false",
+        "order": "updated",
+        "cursor": "second-page"
+      },
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/conversations",
+      "query": {
+        "limit": "100",
+        "offset": "0",
+        "is_archived": "true",
+        "order": "updated"
+      },
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/gizmos/snorlax/sidebar",
+      "query": {
+        "conversations_per_gizmo": "0"
+      },
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/gizmos/g-p-fixture/conversations",
+      "query": {
+        "limit": "50",
+        "cursor": "0"
+      },
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/conversation/current",
+      "query": {},
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/conversation/history1",
+      "query": {},
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/conversation/history2",
+      "query": {},
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/conversation/archived",
+      "query": {},
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/conversation/project",
+      "query": {},
+      "method": "GET"
+    },
+    {
+      "path": "/api/auth/session",
+      "query": {},
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/conversations",
+      "query": {
+        "limit": "100",
+        "offset": "0",
+        "is_archived": "false",
+        "order": "updated"
+      },
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/conversations",
+      "query": {
+        "limit": "100",
+        "offset": "0",
+        "is_archived": "false",
+        "order": "updated",
+        "cursor": "second-page"
+      },
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/conversations",
+      "query": {
+        "limit": "100",
+        "offset": "0",
+        "is_archived": "true",
+        "order": "updated"
+      },
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/gizmos/snorlax/sidebar",
+      "query": {
+        "conversations_per_gizmo": "0"
+      },
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/gizmos/g-p-fixture/conversations",
+      "query": {
+        "limit": "50",
+        "cursor": "0"
+      },
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/conversation/current",
+      "query": {},
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/conversation/history1",
+      "query": {},
+      "method": "GET"
+    },
+    {
+      "path": "/api/auth/session",
+      "query": {},
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/conversations",
+      "query": {
+        "limit": "100",
+        "offset": "0",
+        "is_archived": "false",
+        "order": "updated"
+      },
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/conversations",
+      "query": {
+        "limit": "100",
+        "offset": "0",
+        "is_archived": "true",
+        "order": "updated"
+      },
+      "method": "GET"
+    },
+    {
+      "path": "/backend-api/gizmos/snorlax/sidebar",
+      "query": {
+        "conversations_per_gizmo": "0"
+      },
+      "method": "GET"
+    }
+  ],
+  "finishedAt": "2026-12-04T05:44:43.479Z",
+  "passed": true
+}

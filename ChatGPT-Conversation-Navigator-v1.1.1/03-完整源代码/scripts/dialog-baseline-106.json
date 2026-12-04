@@ -1,0 +1,23 @@
+{
+  "baseline": "ChatGPT Conversation Navigator v1.0.6",
+  "baselineArchiveSha256": "7f6aada5d3e118325d6d8dc4ada4fd8eb825c95fdec956638b495dfc99f6d834",
+  "recordedAt": "2026-12-04T05:44:35.575Z",
+  "blocks": [
+    {
+      "name": "native-top-layer-dialog",
+      "start": " proto.dialog=function(",
+      "end": " proto.closeModal=function(",
+      "path": "packages/ui/final-presentation.ts",
+      "bytes": 1345,
+      "sha256": "aefecac97e551aa9d35b79a1fddfda03e18f9200ab05f66886b4f1c31a7681ab"
+    },
+    {
+      "name": "close-and-restore-focus-without-scroll",
+      "start": " proto.closeModal=function(",
+      "end": " proto.toast=function(",
+      "path": "packages/ui/final-presentation.ts",
+      "bytes": 327,
+      "sha256": "4945b75245896178adae38839765964ee77b56d36176b5a7326c07cdf9c6ed47"
+    }
+  ]
+}

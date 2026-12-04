@@ -1,0 +1,46 @@
+{
+  "version": "1.1.0",
+  "scope": "Actual synthetic DOCX rendered by bundled LibreOffice and actual Chromium PDF. All DOCX pages visually inspected; not Microsoft Word UI.",
+  "checks": [
+    {
+      "name": "sample DOCX has 2 rendered pages",
+      "passed": true
+    },
+    {
+      "name": "DOCX contains native editable OMML",
+      "passed": true
+    },
+    {
+      "name": "Word upper bar is an OMML bar",
+      "passed": true
+    },
+    {
+      "name": "All Chinese acceptance strings exist in rendered PDF text",
+      "passed": true
+    },
+    {
+      "name": "DOCX XML is UTF-8 and parses",
+      "passed": true
+    },
+    {
+      "name": "PDF sample has 2 real pages",
+      "passed": true
+    }
+  ],
+  "docxSha256": "0a18ad924fb239150bf3af4bc0c2a33476a7087d17a24daaf44fb78561e43633",
+  "docxPages": 2,
+  "pdfPages": 2,
+  "ommlCount": 6,
+  "wordImages": [
+    "word-render-final110/page-1.png",
+    "word-render-final110/page-2.png"
+  ],
+  "fallbackImages": [
+    "word-fallback-render/page-1.png"
+  ],
+  "pdfImages": [
+    "pdf-render-final/page-1.png",
+    "pdf-render-final/page-2.png"
+  ],
+  "passed": true
+}

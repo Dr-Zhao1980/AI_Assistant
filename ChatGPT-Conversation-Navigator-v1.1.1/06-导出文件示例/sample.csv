@@ -1,0 +1,32 @@
+﻿"序号","分支 ID","角色","时间","思考过程","正文"
+"1","main","user","2026-12-04 00:01:00 UTC","","请验证中文、数学公式、代码和真正的分支。"
+"2","main","assistant","2026-12-04 00:03:00 UTC","这是接口显式提供的公开思考摘要。检验变量后，得到 $a^2+b^2=c^2$。","# 公式与中文
+
+行内美元：$E=mc^2$；括号：\(\alpha+\beta=\gamma\)。中文不会乱码：天地玄黄，符号 ∑→∞ 😀。
+
+$$
+\frac{1}{n}\sum_{i=1}^{n}(x_i-\bar x)^2=\sigma^2
+$$
+
+\[
+A=\begin{pmatrix}1&2\\3&4\end{pmatrix},\quad \sqrt{x^2+y^2},\quad \int_0^1 x^2\,dx=\frac13
+\]
+
+| 项目 | 值 |
+|---|---|
+| 中文单元格 | 完整可读 |
+| 方差 | $\sigma^2$ |
+
+~~~python
+# 中文注释
+import math
+def variance(xs):
+    mean = sum(xs) / len(xs)
+    return sum((x - mean)**2 for x in xs) / len(xs)
+print(""中文输出"", variance([1, 2, 3]))
+~~~
+"
+"3","branch:u2","user","2026-12-04 00:05:00 UTC","","原问题：给出一句解释。"
+"4","branch:u2","assistant","2026-12-04 00:06:00 UTC","","原始分支的结论，保留但不与改写分支合并。"
+"5","branch:u2-edit","user","2026-12-04 00:07:00 UTC","","编辑后的问题：再解释一次。"
+"6","branch:u2-edit","assistant","2026-12-04 00:08:00 UTC","","当前分支的结论，结构父节点应被折叠。"

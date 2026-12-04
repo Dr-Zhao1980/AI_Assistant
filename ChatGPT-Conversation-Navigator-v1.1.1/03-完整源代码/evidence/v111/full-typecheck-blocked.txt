@@ -1,0 +1,30 @@
+error TS2688: Cannot find type definition file for 'chai'.
+  The file is in the program because:
+    Entry point for implicit type library 'chai'
+error TS2688: Cannot find type definition file for 'chrome'.
+  The file is in the program because:
+    Entry point for implicit type library 'chrome'
+error TS2688: Cannot find type definition file for 'deep-eql'.
+  The file is in the program because:
+    Entry point for implicit type library 'deep-eql'
+error TS2688: Cannot find type definition file for 'estree'.
+  The file is in the program because:
+    Entry point for implicit type library 'estree'
+error TS2688: Cannot find type definition file for 'har-format'.
+  The file is in the program because:
+    Entry point for implicit type library 'har-format'
+error TS2688: Cannot find type definition file for 'jsdom'.
+  The file is in the program because:
+    Entry point for implicit type library 'jsdom'
+error TS2688: Cannot find type definition file for 'katex'.
+  The file is in the program because:
+    Entry point for implicit type library 'katex'
+error TS2688: Cannot find type definition file for 'node'.
+  The file is in the program because:
+    Entry point for implicit type library 'node'
+error TS2688: Cannot find type definition file for 'tough-cookie'.
+  The file is in the program because:
+    Entry point for implicit type library 'tough-cookie'
+error TS2688: Cannot find type definition file for 'trusted-types'.
+  The file is in the program because:
+    Entry point for implicit type library 'trusted-types'

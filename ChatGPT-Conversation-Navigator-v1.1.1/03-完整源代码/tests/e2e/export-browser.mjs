@@ -1,0 +1,14 @@
+import { chromium } from 'playwright';
+import { resolve } from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { writeFile } from 'node:fs/promises';
+const browser=await chromium.launch({executablePath:process.env.CCN_CHROMIUM||chromium.executablePath(),headless:true,args:['--no-sandbox']});
+const page=await browser.newPage({viewport:{width:1380,height:980}});const errors=[];page.on('pageerror',e=>errors.push(e.message));
+await page.goto(pathToFileURL(resolve('evidence/export-samples/CCN-export-sample.html')).href);await page.evaluate(()=>document.fonts.ready);
+await page.screenshot({path:'evidence/export-samples/CCN-export-preview.png',fullPage:true});
+await page.locator('#search').fill('协方差');await page.waitForTimeout(200);const filtered=await page.locator('.message:visible').count();if(filtered!==2)throw Error('Expected 2 covariance search matches, got '+filtered);
+await page.locator('#reset').click();await page.locator('#branch').selectOption('a3');const oldBranch=await page.locator('.message:visible').count();if(oldBranch!==6)throw Error('Expected 6 old-branch nodes, got '+oldBranch);
+await page.locator('#reset').click();await page.goto(pathToFileURL(resolve('evidence/export-samples/CCN-print-sample.html')).href);await page.evaluate(()=>document.fonts.ready);
+await page.pdf({path:'evidence/export-samples/CCN-export-sample.pdf',format:'A4',printBackground:true,preferCSSPageSize:true,displayHeaderFooter:true,headerTemplate:'<span></span>',footerTemplate:'<div style="width:100%;font-size:8px;text-align:center;color:#555"><span class="pageNumber"></span> / <span class="totalPages"></span></div>'});
+const summary={browser:await browser.version(),htmlMessages:await page.locator('.message').count(),mathExpressions:await page.locator('.katex').count(),searchMatches:filtered,oldBranchVisible:oldBranch,pageErrors:errors,pdfGenerated:true};
+await writeFile('evidence/export-samples/browser-validation.json',JSON.stringify(summary,null,2));await browser.close();console.log(JSON.stringify(summary));

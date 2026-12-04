@@ -1,0 +1,179 @@
+{
+  "format": "ccn-runtime-license-inventory",
+  "version": 1,
+  "verifiedDate": "2026-12-03",
+  "source": "Actual package-lock.json production dependency entries and installed package license files; not a complete legal or vulnerability audit.",
+  "components": [
+    {
+      "name": "@types/trusted-types",
+      "version": "2.0.7",
+      "declaredLicense": "MIT",
+      "resolved": "https://registry.npmjs.org/@types/trusted-types/-/trusted-types-2.0.7.tgz",
+      "integrity": "sha512-ScaPdn1dQczgbl0QFTeTOmVHFULt394XJgOQNoyVhZ6r2vLnMLJfBPd53SB52T/3G36VI1/g2MZaX0cwDuXsfw==",
+      "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+      "installationPath": "node_modules/@types/trusted-types",
+      "licenseFiles": [
+        {
+          "path": "licenses/types__trusted-types-2.0.7/LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "note": "Type declarations; no browser JavaScript emitted."
+    },
+    {
+      "name": "commander",
+      "version": "15.1.0",
+      "declaredLicense": "MIT",
+      "resolved": "https://registry.npmjs.org/commander/-/commander-15.1.0.tgz",
+      "integrity": "sha512-cgnQ88TRrWcC7pVq46RzJVRMktu3W2RcbnoidnfBsl1bmDCBwJS/udcIZpKoCrbAYYaCqsz1yZCVIgbIaU3ddQ==",
+      "repository": "git+https://github.com/tj/commander.js.git",
+      "installationPath": "node_modules/commander",
+      "licenseFiles": [
+        {
+          "path": "licenses/commander-15.1.0/LICENSE",
+          "sha256": "04512a63dce4d2d506ad612dc0bd7681ccf6e3655f7b6eaef7dfac8323d1ec0b"
+        }
+      ],
+      "note": "KaTeX CLI dependency; browser bundle does not invoke CLI."
+    },
+    {
+      "name": "docx",
+      "version": "9.16.2",
+      "declaredLicense": "MIT",
+      "resolved": "https://registry.npmjs.org/docx/-/docx-9.16.2.tgz",
+      "integrity": "sha512-fAfSwHxuZMad4f3c8A58mATZIv9SV4bm2rDBoFHvUaGdeT06SvJpLY0Q+eJAvCNCnIISQr1Hmu740y83WJa77w==",
+      "repository": "git+https://github.com/dolanmiu/docx.git",
+      "installationPath": "node_modules/docx",
+      "licenseFiles": [
+        {
+          "path": "licenses/docx-9.16.2/LICENSE",
+          "sha256": "b5b2364c0c95a26b2a2399d7e706a61acac680be1d5b180b00592ee85830bffb"
+        }
+      ],
+      "note": "Runtime dependency; tree-shaken where unused."
+    },
+    {
+      "name": "@types/node",
+      "version": "26.6.11",
+      "declaredLicense": "MIT",
+      "resolved": "https://registry.npmjs.org/@types/node/-/node-26.6.11.tgz",
+      "integrity": "sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==",
+      "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+      "installationPath": "node_modules/docx/node_modules/@types/node",
+      "licenseFiles": [
+        {
+          "path": "licenses/types__node-26.6.11/LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "note": "Type declarations; no browser JavaScript emitted."
+    },
+    {
+      "name": "undici-types",
+      "version": "8.9.0",
+      "declaredLicense": "MIT",
+      "resolved": "https://registry.npmjs.org/undici-types/-/undici-types-8.9.0.tgz",
+      "integrity": "sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==",
+      "repository": "git+https://github.com/nodejs/undici.git",
+      "installationPath": "node_modules/docx/node_modules/undici-types",
+      "licenseFiles": [
+        {
+          "path": "licenses/undici-types-8.9.0/LICENSE",
+          "sha256": "a6db8096b2707bc0102d256917d4d33f298ba36d8c3f25de067a2b5bb379db27"
+        }
+      ],
+      "note": "Type declarations; no browser JavaScript emitted."
+    },
+    {
+      "name": "dompurify",
+      "version": "3.5.1",
+      "declaredLicense": "(MPL-2.0 OR Apache-2.0)",
+      "resolved": "https://registry.npmjs.org/dompurify/-/dompurify-3.5.1.tgz",
+      "integrity": "sha512-9fRTM0QJhaSDzR2y4Ym59AW3J3wvNIsQrFQmDilCsExEA/Daks2t5UXh75tE38PB7v8S2/3+JP1UT89Zo9YvEg==",
+      "repository": "git://github.com/cure53/DOMPurify.git",
+      "installationPath": "node_modules/dompurify",
+      "licenseFiles": [
+        {
+          "path": "licenses/dompurify-3.5.1/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "licenses/dompurify-3.5.1/LICENSE-MPL",
+          "sha256": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85"
+        }
+      ],
+      "note": "Declared runtime dependency; current export renderer uses explicit token rendering and escapes raw HTML."
+    },
+    {
+      "name": "fflate",
+      "version": "0.8.3",
+      "declaredLicense": "MIT",
+      "resolved": "https://registry.npmjs.org/fflate/-/fflate-0.8.3.tgz",
+      "integrity": "sha512-tbZNuJrLwGUp3zshBtdy4W+ORxZuIh8a5ilyIEQDC5rY1f3U20JMry0Ll3WBzU58EZKsEuJFXhb5gwv8CsPvgA==",
+      "repository": "https://github.com/101arrowz/fflate",
+      "installationPath": "node_modules/fflate",
+      "licenseFiles": [
+        {
+          "path": "licenses/fflate-0.8.3/LICENSE",
+          "sha256": "0a1df3a083d0c010560aa342e87959c8c1070e6fd54545741f083f22d0c8b551"
+        }
+      ],
+      "note": "Runtime dependency; tree-shaken where unused."
+    },
+    {
+      "name": "katex",
+      "version": "0.19.1",
+      "declaredLicense": "MIT",
+      "resolved": "https://registry.npmjs.org/katex/-/katex-0.19.1.tgz",
+      "integrity": "sha512-jG8uKntjSEcm2EpQOh0XturpPuuC9r3Sq5HLHdsFdWZT27E672SF19QEi+of0/YeOy15lDgRhKvr5614uRrEfA==",
+      "repository": "https://github.com/KaTeX/KaTeX.git",
+      "installationPath": "node_modules/katex",
+      "licenseFiles": [
+        {
+          "path": "licenses/katex-0.19.1/LICENSE",
+          "sha256": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3"
+        }
+      ],
+      "note": "Runtime dependency; tree-shaken where unused."
+    },
+    {
+      "name": "marked",
+      "version": "18.4.0",
+      "declaredLicense": "MIT",
+      "resolved": "https://registry.npmjs.org/marked/-/marked-18.4.0.tgz",
+      "integrity": "sha512-evbvoaiBPFO2lk2kSkIbrwjPMuX/HjKyefPdZbtwccsJWY91xlLF/SzB5hRsAOwStztmKC09i+IGsUcTYMt//A==",
+      "repository": "git+https://github.com/markedjs/marked.git",
+      "installationPath": "node_modules/marked",
+      "licenseFiles": [
+        {
+          "path": "licenses/marked-18.4.0/LICENSE",
+          "sha256": "8e3a3f82f59a60958f56ca08f445647c32a4733dc7ca6c2c46f6eb898471ab9c"
+        }
+      ],
+      "note": "Runtime dependency; tree-shaken where unused."
+    },
+    {
+      "name": "nanoid",
+      "version": "6.0.2",
+      "declaredLicense": "MIT",
+      "resolved": "https://registry.npmjs.org/nanoid/-/nanoid-6.0.2.tgz",
+      "integrity": "sha512-hIvVOb9Qr1p/9CNNLOe0OlWvgx/ziTsVwKN/GDSsuArN2K0wDiafP3s0SWmsm7o2BdnyS8Z9Z64NFBUbn6ziBg==",
+      "repository": "ai/nanoid",
+      "installationPath": "node_modules/nanoid",
+      "licenseFiles": [
+        {
+          "path": "licenses/nanoid-6.0.2/LICENSE",
+          "sha256": "4383cb2c3608397ce7a4159502614ed66890f8999c2a9c056dd3b1024d6721f0"
+        }
+      ],
+      "note": "Runtime dependency; tree-shaken where unused."
+    }
+  ],
+  "fontComponent": {
+    "name": "KaTeX fonts",
+    "version": "bundled with 0.19.1",
+    "license": "OFL-1.1",
+    "path": "licenses/katex-fonts/OFL-1.1.txt",
+    "provenance": "licenses/katex-fonts/FONT_PROVENANCE.json"
+  }
+}

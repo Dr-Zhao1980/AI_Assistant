@@ -1,0 +1,122 @@
+{
+  "version": "v110",
+  "source": "/workspace/scratch/d1a2c239936d/ccn110",
+  "browser": "158.0.8127.0",
+  "scope": "actual unchanged navigation source, rebuilt with esbuild; synthetic committed React fibers/keyed virtualizer in real Chromium",
+  "checks": [
+    {
+      "name": "10000 virtual messages: five far native jumps, exact keys, zero position probes",
+      "status": "passed",
+      "ms": 568,
+      "evidence": {
+        "calls": [
+          {
+            "key": "key-0",
+            "align": "top",
+            "behavior": "instant",
+            "signal": true,
+            "resolved": "m-0"
+          },
+          {
+            "key": "key-5000",
+            "align": "top",
+            "behavior": "instant",
+            "signal": true,
+            "resolved": "m-5000"
+          },
+          {
+            "key": "key-9998",
+            "align": "top",
+            "behavior": "instant",
+            "signal": true,
+            "resolved": "m-9998"
+          },
+          {
+            "key": "key-5",
+            "align": "top",
+            "behavior": "instant",
+            "signal": true,
+            "resolved": "m-5"
+          },
+          {
+            "key": "key-7777",
+            "align": "top",
+            "behavior": "instant",
+            "signal": true,
+            "resolved": "m-7777"
+          }
+        ],
+        "writes": [],
+        "mounted": 1
+      }
+    },
+    {
+      "name": "missing native identity produces no movement and no flash",
+      "status": "passed",
+      "ms": 517
+    },
+    {
+      "name": "wrong native mount cannot verify or trigger retry",
+      "status": "passed",
+      "ms": 414
+    },
+    {
+      "name": "native history hydration followed by one exact key dispatch",
+      "status": "passed",
+      "ms": 121
+    },
+    {
+      "name": "hidden presentation timeline is excluded",
+      "status": "passed",
+      "ms": 129
+    },
+    {
+      "name": "legacy native message-ID ref dispatches once",
+      "status": "passed",
+      "ms": 143
+    },
+    {
+      "name": "duplicate native identity fails closed",
+      "status": "passed",
+      "ms": 416
+    },
+    {
+      "name": "rapid second click cancels the old native request",
+      "status": "passed",
+      "ms": 400
+    },
+    {
+      "name": "mounted identity uses one instant write, repeated click stays fixed",
+      "status": "passed",
+      "ms": 194
+    },
+    {
+      "name": "measured exact native shell uses one instant anchor write",
+      "status": "passed",
+      "ms": 2023
+    },
+    {
+      "name": "different-conversation owner is rejected without moving",
+      "status": "passed",
+      "ms": 2299
+    },
+    {
+      "name": "user UUID maps to its native row even if absent from messageIds",
+      "status": "passed",
+      "ms": 107
+    },
+    {
+      "name": "mint flash colors remain exact in light and dark themes",
+      "status": "passed",
+      "ms": 176
+    },
+    {
+      "name": "history prewarm runs once per route and never writes viewport position",
+      "status": "passed",
+      "ms": 552
+    }
+  ],
+  "pageErrors": [],
+  "passed": true,
+  "finishedAt": "2026-12-04T05:44:52.590Z"
+}

@@ -1,0 +1,31 @@
+// Offline, exact v1.0.5 patch. Run with an unmodified extracted baseline and output directory.
+// Normal npm build also includes final-presentation/final-diagnostics from source.
+const fs=require('fs'),path=require('path'),crypto=require('crypto');let ts;try{ts=require('typescript')}catch{ts=require(process.env.CCN_TYPESCRIPT||'/opt/nvm/versions/node/v22.16.0/lib/node_modules/typescript')}
+const src=path.resolve(__dirname,'..'),base=path.resolve(process.argv[2]),out=path.resolve(process.argv[3]||path.join(src,'dist'));const read=p=>fs.readFileSync(p,'utf8');
+const oldsrc=path.join(base,'03-完整源代码'),edge=path.join(base,'01-Edge浏览器扩展'),user=path.join(base,'02-油猴脚本','ChatGPT-Conversation-Navigator.user.js');
+const hash=x=>crypto.createHash('sha256').update(x).digest('hex');
+function transpile(dir,file){const result=ts.transpileModule(read(path.join(dir,file)),{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.CommonJS,esModuleInterop:false},reportDiagnostics:true});if(result.diagnostics?.some(d=>d.category===ts.DiagnosticCategory.Error))throw Error('TypeScript transpile failure '+file);return result.outputText}
+function once(s,old,next){if(!old||s.split(old).length!==2)throw Error('Expected exactly one match '+old.slice(0,140));return s.replace(old,()=>next)}
+const css=dir=>read(path.join(dir,'packages/ui/styles.ts')).split('String.raw`')[1].split('`;')[0];
+const oldRuntime=transpile(oldsrc,'packages/ui/runtime.ts'),newRuntime=transpile(src,'packages/ui/runtime.ts');
+const mod=(name,file)=>`\nconst ${name}=(()=>{const exports={};\n${transpile(src,file)}\nreturn exports;})();\n`;
+const newModules=mod('__ccn106_ui','packages/ui/final-presentation.ts')+mod('__ccn106_log','packages/ui/final-diagnostics.ts');
+const audit={baseline:'1.0.5',version:'1.0.6',protected:[],bundles:[]};
+// Source modules covering navigation, storage, conversation parsing, search and page observation must be byte-identical.
+for(const dir of ['packages/adapters','packages/navigation','packages/storage','packages/core','packages/search','packages/export'])for(const file of fs.readdirSync(path.join(oldsrc,dir))){const f=dir+'/'+file;const a=fs.readFileSync(path.join(oldsrc,f)),b=fs.readFileSync(path.join(src,f));if(!a.equals(b))throw Error('Protected module changed: '+f);audit.protected.push({file:f,sha256:hash(a)});}
+// Protect the entire navigation and cache runtime blocks, not only the helper modules.
+const runtimeOld=read(path.join(oldsrc,'packages/ui/runtime.ts')),runtimeNew=read(path.join(src,'packages/ui/runtime.ts'));
+for(const [start,end] of [[' private trackRead(){',' private diagnostics()'],["  if(name==='settings'){","  if(name==='show-export')"],["  if(name==='cache'){","  if(name==='batch-export'){"],[' private async switchBranch(',' private extensionMessage=']]){
+ const a0=runtimeOld.indexOf(start),b0=runtimeNew.indexOf(start);let ae=runtimeOld.indexOf(end,a0),be=runtimeNew.indexOf(end,b0);if(end==="  if(name==='show-export')")ae=runtimeOld.indexOf("  if(name==='export'&&c)",a0);if(a0<0||b0<0||ae<0||be<0)throw Error('Audit marker missing');const a=runtimeOld.slice(a0,ae),b=runtimeNew.slice(b0,be);if(a!==b)throw Error('Protected runtime block changed: '+start);audit.protected.push({file:'runtime block '+start,sha256:hash(a)});}
+// Everything preceding the diagnostics method, apart from new imports, is exactly unchanged.
+const a=runtimeOld.slice(runtimeOld.indexOf('const pause='),runtimeOld.indexOf(' private diagnostics()'));const b=runtimeNew.slice(runtimeNew.indexOf('const pause='),runtimeNew.indexOf(' private diagnostics()'));if(a!==b)throw Error('Protected runtime initialization/data/cache changed');audit.protected.push({file:'runtime initialization through trackRead',sha256:hash(a)});
+fs.mkdirSync(out,{recursive:true});fs.cpSync(edge,path.join(out,'edge-extension'),{recursive:true});fs.mkdirSync(path.join(out,'userscript'),{recursive:true});
+for(const [source,dest,ui] of [[path.join(edge,'content.js'),path.join(out,'edge-extension/content.js'),'vi'],[path.join(edge,'sidepanel.js'),path.join(out,'edge-extension/sidepanel.js'),'vi'],[user,path.join(out,'userscript/ChatGPT-Conversation-Navigator.user.js'),'Wi']]){
+ const original=read(source);let s=once(original,oldRuntime,newRuntime);s=once(s,css(oldsrc),css(src));const moduleMarker='const __ccn102_runtime=(()=>{';const insertion=newModules+`__ccn106_ui.installFinalPresentation(${ui}.prototype);\n`+moduleMarker;s=once(s,moduleMarker,insertion);const oldMap='const modules={"../core":__ccn102_core,"../core/types":__ccn102_types,"../storage":__ccn104_storage';const newMap='const modules={"./final-presentation":__ccn106_ui,"./final-diagnostics":__ccn106_log,"../core":__ccn102_core,"../core/types":__ccn102_types,"../storage":__ccn104_storage';s=once(s,oldMap,newMap);s=s.replaceAll('"version","1.0.5"','"version","1.0.6"').replace('// @version      1.0.5','// @version      1.0.6');
+ let reverted=once(s,newMap,oldMap);reverted=once(reverted,insertion,moduleMarker);reverted=once(reverted,newRuntime,oldRuntime);reverted=once(reverted,css(src),css(oldsrc));reverted=reverted.replaceAll('"version","1.0.6"','"version","1.0.5"').replace('// @version      1.0.6','// @version      1.0.5');if(reverted!==original)throw Error('Unexpected bundle changes '+source);fs.writeFileSync(dest,s);audit.bundles.push({file:path.basename(dest),baseline:hash(original),result:hash(s),reversible:true});
+}
+for(const f of ['page.js','background.js']){const orig=fs.readFileSync(path.join(edge,f)),now=fs.readFileSync(path.join(out,'edge-extension',f));if(!orig.equals(now))throw Error(f+' changed');audit.protected.push({file:'distribution '+f,sha256:hash(now)});}
+for(const f of ['manifest.json','options.html','popup.html','pages.css'])fs.copyFileSync(path.join(src,'apps/edge-extension',f),path.join(out,'edge-extension',f));
+// popup is independent; compile its entire tiny entry point without external imports.
+fs.writeFileSync(path.join(out,'edge-extension/popup.js'),'(()=>{\n'+transpile(src,'apps/edge-extension/popup.ts')+'\n})();');
+fs.mkdirSync(path.join(src,'evidence/final-106'),{recursive:true});fs.writeFileSync(path.join(src,'evidence/final-106/scope-audit.json'),JSON.stringify(audit,null,2));console.log('Protected modules/blocks:',audit.protected.length,'reversible bundles:',audit.bundles.length);

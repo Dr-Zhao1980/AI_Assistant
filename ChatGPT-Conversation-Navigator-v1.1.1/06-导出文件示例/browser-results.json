@@ -1,0 +1,136 @@
+{
+  "browser": "158.0.8127.0",
+  "results": [
+    {
+      "format": "html",
+      "status": "passed",
+      "bytes": 406634,
+      "warnings": []
+    },
+    {
+      "format": "md",
+      "status": "passed",
+      "bytes": 1872,
+      "warnings": []
+    },
+    {
+      "format": "txt",
+      "status": "passed",
+      "bytes": 1412,
+      "warnings": []
+    },
+    {
+      "format": "json",
+      "status": "passed",
+      "bytes": 4740,
+      "warnings": []
+    },
+    {
+      "format": "docx",
+      "status": "passed",
+      "bytes": 14376,
+      "warnings": []
+    },
+    {
+      "format": "png",
+      "status": "passed",
+      "bytes": 302342,
+      "warnings": []
+    },
+    {
+      "format": "tex",
+      "status": "passed",
+      "bytes": 2183,
+      "warnings": []
+    },
+    {
+      "format": "csv",
+      "status": "passed",
+      "bytes": 1321,
+      "warnings": [
+        "CSV 以 UTF-8 BOM 编码；以 =、+、-、@ 开头的单元格添加前置单引号，防止电子表格自动执行公式。"
+      ]
+    },
+    {
+      "format": "xlsx",
+      "status": "passed",
+      "bytes": 8774,
+      "warnings": []
+    },
+    {
+      "format": "epub",
+      "status": "passed",
+      "bytes": 319461,
+      "warnings": []
+    },
+    {
+      "format": "obsidian",
+      "status": "passed",
+      "bytes": 2489,
+      "warnings": []
+    },
+    {
+      "format": "notion",
+      "status": "passed",
+      "bytes": 2514,
+      "warnings": []
+    },
+    {
+      "format": "svg",
+      "status": "passed",
+      "bytes": 3785,
+      "warnings": []
+    },
+    {
+      "format": "mmd",
+      "status": "passed",
+      "bytes": 533,
+      "warnings": []
+    },
+    {
+      "format": "tree-md",
+      "status": "passed",
+      "bytes": 897,
+      "warnings": []
+    },
+    {
+      "format": "zip",
+      "status": "passed",
+      "bytes": 436678,
+      "warnings": []
+    },
+    {
+      "scenario": "docx-transparent-formula-fallback",
+      "status": "passed"
+    },
+    {
+      "scenario": "strict-trusted-types-png",
+      "status": "passed",
+      "bytes": 193438
+    },
+    {
+      "scenario": "strict-trusted-types-docx",
+      "status": "passed",
+      "bytes": 15044
+    },
+    {
+      "scenario": "strict-trusted-types-epub",
+      "status": "passed",
+      "bytes": 314941
+    },
+    {
+      "scenario": "streamed-long-png",
+      "status": "passed",
+      "width": 1920,
+      "height": 13036
+    },
+    {
+      "scenario": "PDF-rendered",
+      "status": "passed",
+      "katex": 6,
+      "fallback": 0,
+      "bytes": 337688
+    }
+  ],
+  "pageErrors": []
+}

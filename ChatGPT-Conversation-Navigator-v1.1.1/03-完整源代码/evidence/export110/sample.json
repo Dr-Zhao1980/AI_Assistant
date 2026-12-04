@@ -1,0 +1,152 @@
+{
+  "format": "ccn-conversation",
+  "version": 1,
+  "exportedAt": "2026-12-04T05:44:34.013Z",
+  "selection": {
+    "scope": "all"
+  },
+  "conversation": {
+    "id": "synthetic-export-110",
+    "scope": "import",
+    "title": "CCN v1.1.0 中文与数学验收样例",
+    "nodes": {
+      "u1": {
+        "id": "u1",
+        "messageId": "u1",
+        "parentId": null,
+        "children": [
+          "a1"
+        ],
+        "role": "user",
+        "content": "请验证中文、数学公式、代码和真正的分支。",
+        "contentType": "text",
+        "createdAt": 1796342460000,
+        "updatedAt": 1796342400000,
+        "revision": 1,
+        "contentHash": "u1",
+        "source": "network",
+        "confidence": "authoritative",
+        "status": "complete",
+        "attachments": []
+      },
+      "a1": {
+        "id": "a1",
+        "messageId": "a1",
+        "parentId": "u1",
+        "children": [
+          "u2",
+          "u2-edit"
+        ],
+        "role": "assistant",
+        "content": "# 公式与中文\n\n行内美元：$E=mc^2$；括号：\\(\\alpha+\\beta=\\gamma\\)。中文不会乱码：天地玄黄，符号 ∑→∞ 😀。\n\n$$\n\\frac{1}{n}\\sum_{i=1}^{n}(x_i-\\bar x)^2=\\sigma^2\n$$\n\n\\[\nA=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix},\\quad \\sqrt{x^2+y^2},\\quad \\int_0^1 x^2\\,dx=\\frac13\n\\]\n\n| 项目 | 值 |\n|---|---|\n| 中文单元格 | 完整可读 |\n| 方差 | $\\sigma^2$ |\n\n~~~python\n# 中文注释\nimport math\ndef variance(xs):\n    mean = sum(xs) / len(xs)\n    return sum((x - mean)**2 for x in xs) / len(xs)\nprint(\"中文输出\", variance([1, 2, 3]))\n~~~\n",
+        "contentType": "text",
+        "createdAt": 1796342580000,
+        "updatedAt": 1796342400000,
+        "revision": 1,
+        "contentHash": "a1",
+        "source": "network",
+        "confidence": "authoritative",
+        "status": "complete",
+        "attachments": [],
+        "reasoning": "这是接口显式提供的公开思考摘要。检验变量后，得到 $a^2+b^2=c^2$。",
+        "bookmark": true
+      },
+      "u2": {
+        "id": "u2",
+        "messageId": "u2",
+        "parentId": "a1",
+        "children": [
+          "a2"
+        ],
+        "role": "user",
+        "content": "原问题：给出一句解释。",
+        "contentType": "text",
+        "createdAt": 1796342700000,
+        "updatedAt": 1796342400000,
+        "revision": 1,
+        "contentHash": "u2",
+        "source": "network",
+        "confidence": "authoritative",
+        "status": "complete",
+        "attachments": []
+      },
+      "a2": {
+        "id": "a2",
+        "messageId": "a2",
+        "parentId": "u2",
+        "children": [],
+        "role": "assistant",
+        "content": "原始分支的结论，保留但不与改写分支合并。",
+        "contentType": "text",
+        "createdAt": 1796342760000,
+        "updatedAt": 1796342400000,
+        "revision": 1,
+        "contentHash": "a2",
+        "source": "network",
+        "confidence": "authoritative",
+        "status": "complete",
+        "attachments": []
+      },
+      "u2-edit": {
+        "id": "u2-edit",
+        "messageId": "u2-edit",
+        "parentId": "a1",
+        "children": [
+          "a2-edit"
+        ],
+        "role": "user",
+        "content": "编辑后的问题：再解释一次。",
+        "contentType": "text",
+        "createdAt": 1796342820000,
+        "updatedAt": 1796342400000,
+        "revision": 1,
+        "contentHash": "u2-edit",
+        "source": "network",
+        "confidence": "authoritative",
+        "status": "complete",
+        "attachments": []
+      },
+      "a2-edit": {
+        "id": "a2-edit",
+        "messageId": "a2-edit",
+        "parentId": "u2-edit",
+        "children": [],
+        "role": "assistant",
+        "content": "当前分支的结论，结构父节点应被折叠。",
+        "contentType": "text",
+        "createdAt": 1796342880000,
+        "updatedAt": 1796342400000,
+        "revision": 1,
+        "contentHash": "a2-edit",
+        "source": "network",
+        "confidence": "authoritative",
+        "status": "complete",
+        "attachments": []
+      }
+    },
+    "currentNodeId": "a2-edit",
+    "activePath": [
+      "u1",
+      "a1",
+      "u2-edit",
+      "a2-edit"
+    ],
+    "updatedAt": 1796342400000,
+    "lastRequestAt": 0,
+    "completeness": "complete",
+    "source": "import"
+  },
+  "manifest": {
+    "format": "ccn-export-manifest",
+    "version": 1,
+    "conversationId": "synthetic-export-110",
+    "title": "CCN v1.1.0 中文与数学验收样例",
+    "exportedAt": "2026-12-04T05:44:34.013Z",
+    "completeness": "complete",
+    "selectedCount": 6,
+    "sourceCount": 6,
+    "scope": "all",
+    "warnings": [],
+    "resources": []
+  }
+}

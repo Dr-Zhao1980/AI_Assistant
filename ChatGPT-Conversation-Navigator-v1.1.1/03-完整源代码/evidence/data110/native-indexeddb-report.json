@@ -1,0 +1,104 @@
+{
+  "generatedAt": "2026-12-04T05:44:00.117Z",
+  "browser": "158.0.8127.0",
+  "environment": "isolated synthetic origin, native Chromium IndexedDB",
+  "assertions": [
+    {
+      "name": "unmodified v1.0.6 database loads with all 30 messages",
+      "passed": true
+    },
+    {
+      "name": "v1.0.6 bookmark, note and preference survive",
+      "passed": true
+    },
+    {
+      "name": "database version remains 2",
+      "passed": true
+    },
+    {
+      "name": "legacy nodes receive hashes without deleting content",
+      "passed": true
+    },
+    {
+      "name": "identical 10,000-node scan performs zero message puts",
+      "passed": true
+    },
+    {
+      "name": "bounded native IndexedDB batches restore every message",
+      "passed": true
+    },
+    {
+      "name": "one changed message causes one put and one revision",
+      "passed": true
+    },
+    {
+      "name": "native gzip backup restores Chinese notes and public recap",
+      "passed": true
+    },
+    {
+      "name": "native cache totals include revision bytes",
+      "passed": true
+    },
+    {
+      "name": "visible terminal with a hidden tail counts as one branch",
+      "passed": true
+    },
+    {
+      "name": "sparse descendant updates visible leaf index across hidden nodes",
+      "passed": true
+    },
+    {
+      "name": "compaction preserves hidden-tail branch statistics",
+      "passed": true
+    },
+    {
+      "name": "backup omits account scope",
+      "passed": true
+    }
+  ],
+  "baseline106CodeAvailable": true,
+  "timings": {
+    "initialWriteMs": 892.1000000000931,
+    "identicalScanMs": 615.6999999999534,
+    "readMs": 501.19999999995343,
+    "oneChangeMs": 751.1000000000931
+  },
+  "writes": {
+    "firstWrite": {
+      "requested": 10000,
+      "written": 10000,
+      "unchanged": 0,
+      "bytesSerialized": 7653918
+    },
+    "repeatWrite": {
+      "requested": 10000,
+      "written": 0,
+      "unchanged": 10000,
+      "bytesSerialized": 0
+    },
+    "changedWrite": {
+      "requested": 10000,
+      "written": 1,
+      "unchanged": 9999,
+      "bytesSerialized": 786
+    }
+  },
+  "readBounds": {
+    "maxMessageBatch": 512,
+    "unboundedMessageReads": 0
+  },
+  "memory": {
+    "heapBefore": 16905159,
+    "heapAfter": 32367025,
+    "caveat": "Process JS heap snapshots include fixtures and test harness; this is not an isolated allocation profile."
+  },
+  "stats": {
+    "conversations": 1,
+    "messages": 10000,
+    "branches": 1,
+    "bytes": 7654414,
+    "revisions": 1,
+    "revisionBytes": 476
+  },
+  "pageErrors": []
+}

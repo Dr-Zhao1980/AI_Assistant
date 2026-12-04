@@ -1,0 +1,46 @@
+{
+  "startedAt": "2026-12-04T05:46:38.450Z",
+  "status": "blocked",
+  "scope": "Actual unpacked MV3 output, unmodified browser origin checks, synthetic ChatGPT HTTP. This is not Microsoft Edge on Windows or a signed-in ChatGPT server.",
+  "checks": [
+    {
+      "name": "MV3 background service worker starts from the actual extension folder",
+      "status": "blocked",
+      "detail": "No extension service worker was observed in the available Chromium build within 12 seconds. Actual MV3 execution could not be verified in this environment."
+    },
+    {
+      "name": "MAIN and ISOLATED scripts load and show structured conversation",
+      "status": "not-run",
+      "reason": "Extension runtime was unavailable."
+    },
+    {
+      "name": "Real extension cache RPC persists annotations in background IndexedDB",
+      "status": "not-run",
+      "reason": "Extension runtime was unavailable."
+    },
+    {
+      "name": "Top-layer export dialog in actual MV3 content context",
+      "status": "not-run",
+      "reason": "Extension runtime was unavailable."
+    },
+    {
+      "name": "Extension popup and options scripts parse without errors",
+      "status": "not-run",
+      "reason": "Extension runtime was unavailable."
+    }
+  ],
+  "errors": [],
+  "packagedVersion": "1.1.0",
+  "browserExecutable": "/tmp/chromium",
+  "launchArgs": [
+    "--no-sandbox",
+    "--disable-dev-shm-usage",
+    "--disable-extensions-except=/workspace/scratch/d1a2c239936d/ccn110/dist/edge-extension",
+    "--load-extension=/workspace/scratch/d1a2c239936d/ccn110/dist/edge-extension"
+  ],
+  "browser": "158.0.8127.0",
+  "blockedReason": "No extension service worker was observed in the available Chromium build within 12 seconds. Actual MV3 execution could not be verified in this environment.",
+  "profileCleaned": true,
+  "passed": false,
+  "finishedAt": "2026-12-04T05:46:50.665Z"
+}

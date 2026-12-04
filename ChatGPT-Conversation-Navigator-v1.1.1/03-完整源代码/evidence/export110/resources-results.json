@@ -1,0 +1,33 @@
+{
+  "files": [
+    {
+      "path": "images/0001-Canvas-1.png",
+      "bytes": 190,
+      "mime": "image/png"
+    },
+    {
+      "path": "images/0002-已加载图片.png",
+      "bytes": 149,
+      "mime": "image/png"
+    }
+  ],
+  "records": [
+    {
+      "nodeId": "a1",
+      "attachmentId": "dom-canvas-1",
+      "name": "Canvas-1",
+      "status": "saved",
+      "path": "images/0001-Canvas-1.png"
+    },
+    {
+      "nodeId": "a1",
+      "attachmentId": "dom-image-2",
+      "name": "已加载图片",
+      "status": "saved",
+      "path": "images/0002-已加载图片.png"
+    }
+  ],
+  "unmodified": true,
+  "scrollY": 0,
+  "status": "passed"
+}

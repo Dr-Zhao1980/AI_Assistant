@@ -1,0 +1,149 @@
+{
+  "immediate": {
+    "host": {
+      "opacity": "1",
+      "filter": "none",
+      "backdropFilter": "none",
+      "color": "rgb(232, 234, 237)",
+      "background": "rgba(0, 0, 0, 0)",
+      "animationName": "none",
+      "animationPlayState": "running",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "animations": []
+    },
+    "dialog": {
+      "opacity": "1",
+      "filter": "none",
+      "backdropFilter": "none",
+      "color": "rgb(232, 234, 237)",
+      "background": "rgba(0, 0, 0, 0)",
+      "animationName": "none",
+      "animationPlayState": "running",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 600
+      },
+      "animations": []
+    },
+    "backdrop": {
+      "filter": "none",
+      "backdrop": "blur(4px)",
+      "background": "rgba(16, 31, 26, 0.34)"
+    },
+    "modal": {
+      "opacity": "0",
+      "filter": "none",
+      "backdropFilter": "blur(28px) saturate(1.2)",
+      "color": "rgb(232, 234, 237)",
+      "background": "rgba(25, 34, 33, 0.93)",
+      "animationName": "ccn110-enter",
+      "animationPlayState": "running",
+      "rect": {
+        "x": 8,
+        "y": 13,
+        "width": 359,
+        "height": 584
+      },
+      "animations": [
+        {
+          "playState": "running",
+          "currentTime": 0
+        }
+      ]
+    },
+    "head": {
+      "opacity": "1",
+      "filter": "none",
+      "backdropFilter": "none",
+      "color": "rgb(232, 234, 237)",
+      "background": "rgba(0, 0, 0, 0)",
+      "animationName": "none",
+      "animationPlayState": "running",
+      "rect": {
+        "x": 9,
+        "y": 14,
+        "width": 357,
+        "height": 57
+      },
+      "animations": []
+    }
+  },
+  "settled": {
+    "host": {
+      "opacity": "1",
+      "filter": "none",
+      "backdropFilter": "none",
+      "color": "rgb(232, 234, 237)",
+      "background": "rgba(0, 0, 0, 0)",
+      "animationName": "none",
+      "animationPlayState": "running",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "animations": []
+    },
+    "dialog": {
+      "opacity": "1",
+      "filter": "none",
+      "backdropFilter": "none",
+      "color": "rgb(232, 234, 237)",
+      "background": "rgba(0, 0, 0, 0)",
+      "animationName": "none",
+      "animationPlayState": "running",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 600
+      },
+      "animations": []
+    },
+    "backdrop": {
+      "filter": "none",
+      "backdrop": "blur(4px)",
+      "background": "rgba(16, 31, 26, 0.34)"
+    },
+    "modal": {
+      "opacity": "1",
+      "filter": "none",
+      "backdropFilter": "blur(28px) saturate(1.2)",
+      "color": "rgb(232, 234, 237)",
+      "background": "rgba(25, 34, 33, 0.93)",
+      "animationName": "ccn110-enter",
+      "animationPlayState": "running",
+      "rect": {
+        "x": 8,
+        "y": 8,
+        "width": 359,
+        "height": 584
+      },
+      "animations": []
+    },
+    "head": {
+      "opacity": "1",
+      "filter": "none",
+      "backdropFilter": "none",
+      "color": "rgb(232, 234, 237)",
+      "background": "rgba(0, 0, 0, 0)",
+      "animationName": "none",
+      "animationPlayState": "running",
+      "rect": {
+        "x": 9,
+        "y": 9,
+        "width": 357,
+        "height": 57
+      },
+      "animations": []
+    }
+  }
+}

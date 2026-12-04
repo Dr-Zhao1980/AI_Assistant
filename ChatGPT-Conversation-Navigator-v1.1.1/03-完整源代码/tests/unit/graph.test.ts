@@ -1,0 +1,17 @@
+// @vitest-environment jsdom
+import {describe,expect,it,vi} from 'vitest';
+import type {Conversation,MessageNode}from'../../packages/core/types';
+import {buildCompactGraph,flattenTree,mountBranchGraph}from'../../packages/ui/graph';
+function fixture(count=10000):Conversation{const nodes:Record<string,MessageNode>={};const activePath:string[]=[];for(let i=0;i<count;i++){const id=`n${i}`;activePath.push(id);nodes[id]={id,messageId:id,parentId:i?`n${i-1}`:null,children:i<count-1?[`n${i+1}`]:[],role:i%2?'assistant':'user',content:`消息 ${i}`,contentType:'text',createdAt:i,updatedAt:i,revision:1,contentHash:id,source:'network',confidence:'authoritative',status:'complete',attachments:[]};}return{id:'c',scope:'a',title:'fixture',nodes,activePath,currentNodeId:`n${count-1}`,updatedAt:1,lastRequestAt:1,source:'network',completeness:'complete'};}
+describe('bounded branch views',()=>{
+ it('linear 10,000-message tree has bounded indentation and one compressed card',()=>{const c=fixture();const rows=flattenTree(c);expect(rows).toHaveLength(10000);expect(Math.max(...rows.map(r=>r.depth))).toBe(0);const graph=buildCompactGraph(c);expect(graph.nodes).toHaveLength(1);expect(graph.nodes[0].memberIds).toHaveLength(10000);expect(graph.hiddenCount).toBe(0);});
+ it('expanding a chain reveals a bounded batch and retains all 10,000 identities',()=>{const graph=buildCompactGraph(fixture(),new Set(['n0']));expect(graph.nodes.length).toBeLessThan(30);expect(graph.nodes.length).toBeGreaterThan(1);expect(graph.nodes.reduce((s,n)=>s+n.memberIds.length,0)).toBe(10000);});
+ it('branches preserve shared prefixes once and collapse subtrees',()=>{const c=fixture(20);c.nodes.n10.parentId='n4';c.nodes.n9.children=[];c.nodes.n4.children=['n5','n10'];
+   const rows=flattenTree(c,new Set(['n5']));expect(rows.map(r=>r.id)).toContain('n10');expect(rows.map(r=>r.id)).not.toContain('n6');expect(rows.find(r=>r.id==='n4')?.branchCount).toBe(2);
+   const graph=buildCompactGraph(c);const ids=graph.nodes.flatMap(n=>n.memberIds);expect(new Set(ids).size).toBe(ids.length);expect(graph.edges).toHaveLength(2);});
+ it('a broad tree stays under render budget and focus prioritizes an omitted branch',()=>{const c=fixture();for(let i=1;i<10000;i++){c.nodes[`n${i}`].parentId='n0';c.nodes[`n${i}`].children=[];}c.nodes.n0.children=Array.from({length:9999},(_,i)=>`n${i+1}`);
+   const graph=buildCompactGraph(c,new Set(),120,'n9999');expect(graph.nodes.length).toBeLessThanOrEqual(120);expect(graph.nodes.some(n=>n.memberIds.includes('n9999'))).toBe(true);expect(graph.hiddenCount).toBe(9880);});
+ it('corrupt cycles cannot cause unbounded recursive traversal',()=>{const c=fixture(3);c.nodes.n0.parentId='n2';expect(flattenTree(c).length).toBe(3);expect(buildCompactGraph(c).nodes.flatMap(n=>n.memberIds).length).toBe(3);});
+ it('uses safe SVG text and provides working local selection and cleanup',()=>{const c=fixture(3);c.nodes.n0.content='<img src=x onerror=alert(1)>';const container=document.createElement('div');document.body.append(container);const selected=vi.fn();const mounted=mountBranchGraph(container,c,selected);
+   expect(container.querySelector('img')).toBeNull();const group=container.querySelector<SVGGElement>('[data-node-id]')!;group.dispatchEvent(new MouseEvent('click',{bubbles:true}));expect(selected).toHaveBeenCalledWith('n0');mounted.focus('n2');expect(container.querySelectorAll('svg g[data-node-id]').length).toBeGreaterThan(0);mounted.destroy();expect(container.children.length).toBe(0);container.remove();});
+});

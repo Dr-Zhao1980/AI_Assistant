@@ -1,0 +1,102 @@
+{
+  "version": "1.1.0",
+  "baseline": "ChatGPT Conversation Navigator v1.0.6",
+  "baselineArchiveSha256": "7f6aada5d3e118325d6d8dc4ada4fd8eb825c95fdec956638b495dfc99f6d834",
+  "generatedAt": "2026-12-04T05:53:13.874Z",
+  "passed": true,
+  "checks": [
+    {
+      "kind": "file",
+      "path": "packages/navigation/index.ts",
+      "name": "packages/navigation/index.ts",
+      "baselineSha256": "b364589ba1a718fe923361c006659090a5830a3b2ca415f6386dc77fa4146eef",
+      "currentSha256": "b364589ba1a718fe923361c006659090a5830a3b2ca415f6386dc77fa4146eef",
+      "bytes": 16494,
+      "unchanged": true
+    },
+    {
+      "kind": "file",
+      "path": "packages/adapters/native-navigation.ts",
+      "name": "packages/adapters/native-navigation.ts",
+      "baselineSha256": "daf3e33c8975fa34b384d50287fee2a691b226784c821e8b2992f7ed5adaa44f",
+      "currentSha256": "daf3e33c8975fa34b384d50287fee2a691b226784c821e8b2992f7ed5adaa44f",
+      "bytes": 21767,
+      "unchanged": true
+    },
+    {
+      "kind": "file",
+      "path": "packages/adapters/navigation.ts",
+      "name": "packages/adapters/navigation.ts",
+      "baselineSha256": "392daa6f0269264afa04ebb522e5c6b65613641eea51fd88e826166b91a55ff3",
+      "currentSha256": "392daa6f0269264afa04ebb522e5c6b65613641eea51fd88e826166b91a55ff3",
+      "bytes": 14577,
+      "unchanged": true
+    },
+    {
+      "kind": "file",
+      "path": "packages/adapters/bridge.ts",
+      "name": "packages/adapters/bridge.ts",
+      "baselineSha256": "603b142fb9ffe2b9ece06608e190dcf14f8adb57a3d0da6ede4e11e1abc6d4db",
+      "currentSha256": "603b142fb9ffe2b9ece06608e190dcf14f8adb57a3d0da6ede4e11e1abc6d4db",
+      "bytes": 7509,
+      "unchanged": true
+    },
+    {
+      "kind": "file",
+      "path": "packages/adapters/dom.ts",
+      "name": "packages/adapters/dom.ts",
+      "baselineSha256": "a0d57ee2f01f060d374aaf25050c35a873e93fb9c14fd7fcf93de2aa93f5c146",
+      "currentSha256": "a0d57ee2f01f060d374aaf25050c35a873e93fb9c14fd7fcf93de2aa93f5c146",
+      "bytes": 7242,
+      "unchanged": true
+    },
+    {
+      "kind": "file",
+      "path": "packages/adapters/page-world.ts",
+      "name": "packages/adapters/page-world.ts",
+      "baselineSha256": "1acb96a8aa3c95ebdc15fd3330c5e27dd1e4f02eede7ede00716d23c25395e2d",
+      "currentSha256": "1acb96a8aa3c95ebdc15fd3330c5e27dd1e4f02eede7ede00716d23c25395e2d",
+      "bytes": 25057,
+      "unchanged": true
+    },
+    {
+      "kind": "block",
+      "path": "packages/ui/runtime.ts",
+      "name": "native-engine-construction",
+      "baselineSha256": "efa676141d0c29435424a9280d901a4202b32863f12521f64ab8a26fdd71d776",
+      "currentSha256": "efa676141d0c29435424a9280d901a4202b32863f12521f64ab8a26fdd71d776",
+      "bytes": 367,
+      "unchanged": true
+    },
+    {
+      "kind": "block",
+      "path": "packages/ui/runtime.ts",
+      "name": "verified-navigation-actions",
+      "baselineSha256": "4e90d5a3b1aa11ebfca65637bffa23a39a78978f8380f07fc454aaf045ca0475",
+      "currentSha256": "4e90d5a3b1aa11ebfca65637bffa23a39a78978f8380f07fc454aaf045ca0475",
+      "bytes": 3303,
+      "unchanged": true
+    },
+    {
+      "kind": "block",
+      "path": "packages/ui/runtime.ts",
+      "name": "native-branch-switching",
+      "baselineSha256": "894207b594718a4b3147d7747568fa645fea72d4efcb0356bc19536f6273982e",
+      "currentSha256": "894207b594718a4b3147d7747568fa645fea72d4efcb0356bc19536f6273982e",
+      "bytes": 2446,
+      "unchanged": true
+    }
+  ],
+  "coverage": [
+    "turnListApi.scrollToKey",
+    "UUID/native turn-key resolution",
+    "native history preparation",
+    "zero probing scroll",
+    "verified safe top alignment",
+    "mint flash",
+    "navigation cancellation",
+    "native branch controls",
+    "page observer and old bridge"
+  ],
+  "interpretation": "Exact source bytes and protected runtime blocks match the supplied v1.0.6 archive. New scanner and presentation code are outside these blocks. Runtime behavior is also covered by navigation regression tests; hash matching alone does not prove a future ChatGPT server layout."
+}

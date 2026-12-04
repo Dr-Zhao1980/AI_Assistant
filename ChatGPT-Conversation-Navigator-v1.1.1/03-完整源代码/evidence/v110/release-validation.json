@@ -1,0 +1,27 @@
+{
+  "version": "1.1.0",
+  "counts": {
+    "unitAndIntegration": 245,
+    "testFiles": 20,
+    "navigationHashes": 9,
+    "dialogHashes": 2,
+    "shippedUserscript": 6,
+    "ui": 20,
+    "scan": 6,
+    "resourceBridge": 4,
+    "navigation": 14,
+    "nativeIndexedDB": 13,
+    "exportBrowser": 22,
+    "selectedResourceCapture": 1,
+    "baselineNavigationComparison": 14
+  },
+  "browserChecks": 86,
+  "browser": "158.0.8127.0",
+  "automatedGatesPassed": true,
+  "actualMV3Load": "blocked",
+  "realEdgeValidated": false,
+  "realLoggedInChatGPTValidated": false,
+  "xelatexCompiled": false,
+  "bundleSha256": "edd6c788d0898893bc202fe4f567182938f1ad6ade0205e4aea4e706fced6d82",
+  "navigationBaselineArchiveSha256": "7f6aada5d3e118325d6d8dc4ada4fd8eb825c95fdec956638b495dfc99f6d834"
+}

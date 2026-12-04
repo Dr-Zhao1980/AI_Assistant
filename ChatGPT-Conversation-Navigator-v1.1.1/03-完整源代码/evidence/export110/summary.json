@@ -1,0 +1,155 @@
+{
+  "version": "1.1.0",
+  "unit": {
+    "passed": 37,
+    "failed": 0,
+    "total": 37
+  },
+  "browser": "158.0.8127.0",
+  "browserScenarios": {
+    "passed": 22,
+    "failed": 0,
+    "pageErrors": []
+  },
+  "resourceCapture": "passed",
+  "samples": [
+    {
+      "name": "formula-fallback-0.png",
+      "bytes": 1791,
+      "sha256": "317e710f5d8c69351203acfbefe48326646e030e1e02000bd77f867464eedc66"
+    },
+    {
+      "name": "formula-fallback.docx",
+      "bytes": 15060,
+      "sha256": "e745f8c6dfc2ccbe04a34e43d07479734468929c1e868de62567102cf0f5cbc9"
+    },
+    {
+      "name": "images-canvas-obsidian.zip",
+      "bytes": 2660,
+      "sha256": "dc9da23103fc658aa33228e2a4cea366fa86dfec829c6820496dcedf8dc7c614"
+    },
+    {
+      "name": "long-bottom.png",
+      "bytes": 60759,
+      "sha256": "5c83a12e1341d63be0f0b780d7d9239c5b0ffd1d9f7b4f482712add5570de385"
+    },
+    {
+      "name": "long-sample.png",
+      "bytes": 1291963,
+      "sha256": "b435384c7afe934f9c11d5674dac44ebabb1b8ced77395922d952b69dac0b873"
+    },
+    {
+      "name": "pdf-page-1.png",
+      "bytes": 71531,
+      "sha256": "1309c08a3451636d66b7be889a950a14ca25c5c8934a2f04a9e37e00b413dae6"
+    },
+    {
+      "name": "print-preview.png",
+      "bytes": 203455,
+      "sha256": "a9bd0804e36eba80b9e54b3d8633a69bf6a876de60653e44b1a7da8481832ba1"
+    },
+    {
+      "name": "print.html",
+      "bytes": 406639,
+      "sha256": "5b156a1b6583ba0735f2f7f8c43efc3b7df4b262b5ea841df44c4fd2a34f635b"
+    },
+    {
+      "name": "sample-preview.png",
+      "bytes": 181621,
+      "sha256": "22bd91588372e555e4fdd40b001bc380dc492db000abdefac139ffbcc93a4419"
+    },
+    {
+      "name": "sample.csv",
+      "bytes": 1321,
+      "sha256": "99d95e3142758a4955fb3df347463260ed695ece21d962f79cfe13b75096ec62"
+    },
+    {
+      "name": "sample.docx",
+      "bytes": 14376,
+      "sha256": "0a18ad924fb239150bf3af4bc0c2a33476a7087d17a24daaf44fb78561e43633"
+    },
+    {
+      "name": "sample.epub",
+      "bytes": 319461,
+      "sha256": "cea3acb62ae80c270be6669ac92009d249e98b3a750855bc92496408646efd76"
+    },
+    {
+      "name": "sample.html",
+      "bytes": 406634,
+      "sha256": "20c60ef368c31c260533339732bd40f0f67b3b43c5a5ecbca7701aa35380b2ce"
+    },
+    {
+      "name": "sample.md",
+      "bytes": 1872,
+      "sha256": "d807a379b31c9ea8b011d1eaa174ae66713e3038ac215ef748933b288970e5cd"
+    },
+    {
+      "name": "sample.mmd",
+      "bytes": 533,
+      "sha256": "be546e09c50eb5de1a844a8d1c5ba70633b39be464eb946c4cea9944b924ae04"
+    },
+    {
+      "name": "sample.notion.zip",
+      "bytes": 2514,
+      "sha256": "8b22ad97038af68e352d9c69fbc7caa49196f6d3e07b8c4b575c2adc55ba57e6"
+    },
+    {
+      "name": "sample.obsidian.zip",
+      "bytes": 2489,
+      "sha256": "65507c8edb726bf3f062f4c62e7061914c4ec41f5a01fcf91c00f258b849cdd7"
+    },
+    {
+      "name": "sample.pdf",
+      "bytes": 337688,
+      "sha256": "a8cf695628d1cbcaa069bb26acdbbdd3b258e819b48603a131284efde3c48308"
+    },
+    {
+      "name": "sample.png",
+      "bytes": 302342,
+      "sha256": "0fa00817d241d8366bb44b450c74ecc210b5a3599fa1a7f68c6129084bd9220e"
+    },
+    {
+      "name": "sample.svg",
+      "bytes": 3785,
+      "sha256": "801528a9b64167418ff28bb8c9e7f2019dd81334404f49a2bdac44ebe9ddefdf"
+    },
+    {
+      "name": "sample.tex",
+      "bytes": 2183,
+      "sha256": "5f561d9bab593a1579f60c48f762897a372c3389efed554c2571dc41873a6861"
+    },
+    {
+      "name": "sample.tree.md",
+      "bytes": 897,
+      "sha256": "8fe4aeb4e22e82241186f63f086b6b7bd0f4caddd6619efcd79790d0166631a2"
+    },
+    {
+      "name": "sample.txt",
+      "bytes": 1412,
+      "sha256": "7d5b5d6db14c5481d7eb04b389f605fc73af700859d4506929ffa861ebb848bd"
+    },
+    {
+      "name": "sample.xlsx",
+      "bytes": 8774,
+      "sha256": "dc9fa075c863cbe123d78a2fc75b21297005cc998af3b991221ff205fb23a54f"
+    },
+    {
+      "name": "sample.zip",
+      "bytes": 436678,
+      "sha256": "9d69e1de1fb72ce31304a86066b85aaa480ab8ac1ab66152194ee752d1e48a5b"
+    }
+  ],
+  "limits": [
+    "XeLaTeX compile attempted but environment lacks xelatex.fmt",
+    "Windows Microsoft Word/Edge signed-in validation not executed",
+    "EPUB package and XML checks run; external epubcheck/reader not executed"
+  ],
+  "wordRendering": {
+    "status": "passed",
+    "renderer": "LibreOffice",
+    "pages": 2,
+    "inspection": "Chinese text, overbar, matrix and integral visually checked by primary agent",
+    "evidence": "evidence/v110/word-render-final",
+    "fallbackEvidence": "evidence/v110/word-fallback-render"
+  }
+}

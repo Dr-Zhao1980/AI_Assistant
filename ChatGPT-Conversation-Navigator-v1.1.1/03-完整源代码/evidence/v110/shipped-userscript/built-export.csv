@@ -1,0 +1,36 @@
+﻿"序号","分支 ID","角色","时间","思考过程","正文"
+"1","main","user","2026-12-03 01:06:40 UTC","","如何在超长对话中保留历史分支？"
+"2","main","assistant","2026-12-03 01:07:10 UTC","","## 独立索引与稳定身份
+
+消息通过稳定 ID 连接到树形数据结构；界面只挂载当前可见窗口。第 2 条记录用于合成测试。
+
+- 保留共同祖先与历史路径
+- 对目标消息做身份校验
+- 流式更新使用节流事务
+
+数学公式：$\sigma_\theta \sqrt{r_1^2+r_2^2}$
+
+```typescript
+const target = nodes.get(messageId);
+await navigator.goTo(target);
+```"
+"3","main","user","2026-12-03 01:07:40 UTC","","请比较两种导航方案的优缺点"
+"4","main","assistant","2026-12-03 01:08:10 UTC","","## 实现与验证
+
+消息通过稳定 ID 连接到树形数据结构；界面只挂载当前可见窗口。第 4 条记录用于合成测试。
+
+- 保留共同祖先与历史路径
+- 对目标消息做身份校验
+- 流式更新使用节流事务
+
+数学公式：$\sigma_\theta \sqrt{r_1^2+r_2^2}$
+
+```typescript
+const target = nodes.get(messageId);
+await navigator.goTo(target);
+```"
+"5","main","user","2026-12-03 01:08:40 UTC","","解释一下数学公式与误差传播"
+"6","branch:edited-question","user","2026-12-03 03:36:40 UTC","","修改后的问题：请加入历史分支版本管理。"
+"7","branch:edited-question","assistant","2026-12-03 03:37:00 UTC","","## 新分支
+
+新旧路径共享前缀，旧的 155 条后续消息仍应保留。"
