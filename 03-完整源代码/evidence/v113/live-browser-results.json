@@ -1,0 +1,370 @@
+{
+  "scope": "Actual distributed JS, instrumented entry and route for synthetic about:blank fixture. No real login.",
+  "checks": [
+    {
+      "name": "edge_fixed_hidden_head",
+      "status": "passed",
+      "ms": 1301,
+      "evidence": {
+        "pathLength": 7
+      }
+    },
+    {
+      "name": "edge_streaming_directory",
+      "status": "passed",
+      "ms": 3275,
+      "evidence": {
+        "path": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "answer": "Full answer beta",
+        "search": true,
+        "scrollWrites": 0
+      }
+    },
+    {
+      "name": "edge_continuous_submissions",
+      "status": "passed",
+      "ms": 2727,
+      "evidence": {
+        "path": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "historicalNotAppended": true,
+        "scrollWrites": 0
+      }
+    },
+    {
+      "name": "edge_stale_snapshot",
+      "status": "passed",
+      "ms": 1590,
+      "evidence": {
+        "provisionalCleared": true
+      }
+    },
+    {
+      "name": "edge_timeline_growth",
+      "status": "passed",
+      "ms": 1521,
+      "evidence": {
+        "ticks": 4,
+        "scrollWrites": 0
+      }
+    },
+    {
+      "name": "edge_end_resync",
+      "status": "passed",
+      "ms": 5643,
+      "evidence": {
+        "requests": [
+          "resync"
+        ],
+        "scrollWrites": 0
+      }
+    },
+    {
+      "name": "edge_capture_off",
+      "status": "passed",
+      "ms": 1651,
+      "evidence": {
+        "path": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "name": "edge_owner_race",
+      "status": "passed",
+      "ms": 685,
+      "evidence": {
+        "concurrentRoots": 1,
+        "teardownAndRestart": true
+      }
+    },
+    {
+      "name": "edge_stale_owner",
+      "status": "passed",
+      "ms": 1301,
+      "evidence": {
+        "orphanReclaimed": true,
+        "lateDuplicateRemoved": true
+      }
+    },
+    {
+      "name": "edge_native_rail_overlap",
+      "status": "passed",
+      "ms": 1301,
+      "evidence": {
+        "nativeRailHiddenOnlyInTimeline": true,
+        "mainUnaffected": true
+      }
+    },
+    {
+      "name": "edge_network_only_detached",
+      "status": "passed",
+      "ms": 2168,
+      "evidence": {
+        "networkStartWithoutComposer": true,
+        "differentTurnReply": true,
+        "lateFinal": true
+      }
+    },
+    {
+      "name": "edge_explicit_parent",
+      "status": "passed",
+      "ms": 1453,
+      "evidence": {
+        "stableParentWithoutSendSignal": true
+      }
+    },
+    {
+      "name": "edge_aria_send",
+      "status": "passed",
+      "ms": 1475,
+      "evidence": {
+        "ariaComposer": true
+      }
+    },
+    {
+      "name": "edge_stale_sync_retry",
+      "status": "passed",
+      "ms": 9530,
+      "evidence": {
+        "requests": 2,
+        "pendingCleared": true
+      }
+    },
+    {
+      "name": "edge_large_live",
+      "status": "passed",
+      "ms": 1885,
+      "evidence": {
+        "messages": 10002,
+        "newMessagesVisibleMs": 412,
+        "ticks": 65,
+        "scrollWrites": 0
+      }
+    },
+    {
+      "name": "edge_auth_pause_resume",
+      "status": "passed",
+      "ms": 2234,
+      "evidence": {
+        "noCaptureWhilePaused": true,
+        "sameIdentityResumed": true
+      }
+    },
+    {
+      "name": "edge_auth_boundary",
+      "status": "passed",
+      "ms": 1729,
+      "evidence": {
+        "liveIntentClearedOnBoundary": true
+      }
+    },
+    {
+      "name": "userscript_fixed_hidden_head",
+      "status": "passed",
+      "ms": 529,
+      "evidence": {
+        "pathLength": 7
+      }
+    },
+    {
+      "name": "userscript_streaming_directory",
+      "status": "passed",
+      "ms": 2852,
+      "evidence": {
+        "path": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "answer": "Full answer beta",
+        "search": true,
+        "scrollWrites": 0
+      }
+    },
+    {
+      "name": "userscript_continuous_submissions",
+      "status": "passed",
+      "ms": 2624,
+      "evidence": {
+        "path": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "historicalNotAppended": true,
+        "scrollWrites": 0
+      }
+    },
+    {
+      "name": "userscript_stale_snapshot",
+      "status": "passed",
+      "ms": 1514,
+      "evidence": {
+        "provisionalCleared": true
+      }
+    },
+    {
+      "name": "userscript_timeline_growth",
+      "status": "passed",
+      "ms": 1553,
+      "evidence": {
+        "ticks": 4,
+        "scrollWrites": 0
+      }
+    },
+    {
+      "name": "userscript_end_resync",
+      "status": "passed",
+      "ms": 5739,
+      "evidence": {
+        "requests": [
+          "resync"
+        ],
+        "scrollWrites": 0
+      }
+    },
+    {
+      "name": "userscript_capture_off",
+      "status": "passed",
+      "ms": 1659,
+      "evidence": {
+        "path": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "name": "userscript_owner_race",
+      "status": "passed",
+      "ms": 543,
+      "evidence": {
+        "concurrentRoots": 1,
+        "teardownAndRestart": true
+      }
+    },
+    {
+      "name": "userscript_stale_owner",
+      "status": "passed",
+      "ms": 1072,
+      "evidence": {
+        "orphanReclaimed": true,
+        "lateDuplicateRemoved": true
+      }
+    },
+    {
+      "name": "userscript_native_rail_overlap",
+      "status": "passed",
+      "ms": 1108,
+      "evidence": {
+        "nativeRailHiddenOnlyInTimeline": true,
+        "mainUnaffected": true
+      }
+    },
+    {
+      "name": "userscript_network_only_detached",
+      "status": "passed",
+      "ms": 2161,
+      "evidence": {
+        "networkStartWithoutComposer": true,
+        "differentTurnReply": true,
+        "lateFinal": true
+      }
+    },
+    {
+      "name": "userscript_explicit_parent",
+      "status": "passed",
+      "ms": 1394,
+      "evidence": {
+        "stableParentWithoutSendSignal": true
+      }
+    },
+    {
+      "name": "userscript_aria_send",
+      "status": "passed",
+      "ms": 1350,
+      "evidence": {
+        "ariaComposer": true
+      }
+    },
+    {
+      "name": "userscript_stale_sync_retry",
+      "status": "passed",
+      "ms": 9589,
+      "evidence": {
+        "requests": 2,
+        "pendingCleared": true
+      }
+    },
+    {
+      "name": "userscript_large_live",
+      "status": "passed",
+      "ms": 1946,
+      "evidence": {
+        "messages": 10002,
+        "newMessagesVisibleMs": 421,
+        "ticks": 65,
+        "scrollWrites": 0
+      }
+    },
+    {
+      "name": "userscript_auth_pause_resume",
+      "status": "passed",
+      "ms": 2239,
+      "evidence": {
+        "noCaptureWhilePaused": true,
+        "sameIdentityResumed": true
+      }
+    },
+    {
+      "name": "userscript_auth_boundary",
+      "status": "passed",
+      "ms": 1694,
+      "evidence": {
+        "liveIntentClearedOnBoundary": true
+      }
+    }
+  ],
+  "pageErrors": []
+}

@@ -1,0 +1,147 @@
+{
+  "checkedAt": "2026-12-04T12:15:18.803Z",
+  "projectVersion": "1.1.2",
+  "manifestVersion": 3,
+  "permissions": [
+    "storage",
+    "sidePanel"
+  ],
+  "hostPermissions": [
+    "https://chatgpt.com/*",
+    "https://chat.openai.com/*"
+  ],
+  "scriptSyntax": "passed",
+  "chromiumUtf8": "passed",
+  "encoding": [
+    {
+      "file": "edge-extension/LICENSES.json",
+      "bytes": 7463,
+      "utf8": "valid",
+      "unicodeNoncharacters": 0,
+      "ascii": true,
+      "sha256": "0e8d3fc535d4308b7553d9bd1ff5877af0b54854472b78647a340ae1553a1604"
+    },
+    {
+      "file": "edge-extension/background.js",
+      "bytes": 46260,
+      "utf8": "valid",
+      "unicodeNoncharacters": 0,
+      "ascii": true,
+      "sha256": "32d0f93e4a0fd043c106ca4e841b9275ba1a7635338a29ad85dea690299e638d"
+    },
+    {
+      "file": "edge-extension/content.js",
+      "bytes": 1360392,
+      "utf8": "valid",
+      "unicodeNoncharacters": 0,
+      "ascii": false,
+      "sha256": "eb73642a8b04e0cc02cdccdfe6802979950edfea2c586e1f5a3ebba1071faadc"
+    },
+    {
+      "file": "edge-extension/manifest.json",
+      "bytes": 1710,
+      "utf8": "valid",
+      "unicodeNoncharacters": 0,
+      "ascii": false,
+      "sha256": "0af87eff3caf4fd5a0422e2e9c63b3a5a8b0c7e0020dcf21de6f078835705784"
+    },
+    {
+      "file": "edge-extension/options.html",
+      "bytes": 3400,
+      "utf8": "valid",
+      "unicodeNoncharacters": 0,
+      "ascii": false,
+      "sha256": "90236aad23ba87edf7b2602dba0f00a7f49d2db6d41778233e619ff702db99ec"
+    },
+    {
+      "file": "edge-extension/options.js",
+      "bytes": 2674,
+      "utf8": "valid",
+      "unicodeNoncharacters": 0,
+      "ascii": true,
+      "sha256": "536d6dd68726dbd7da658297a9d31b1b30fb4586a89d0143d4e2a8c9a46ca336"
+    },
+    {
+      "file": "edge-extension/page.js",
+      "bytes": 108709,
+      "utf8": "valid",
+      "unicodeNoncharacters": 0,
+      "ascii": false,
+      "sha256": "44d9efcc4d731f326acd121a8b9916f4b7f412c84e69447ad933f5492602d5c4"
+    },
+    {
+      "file": "edge-extension/pages.css",
+      "bytes": 2205,
+      "utf8": "valid",
+      "unicodeNoncharacters": 0,
+      "ascii": true,
+      "sha256": "c46e128721bc53d325dec41eb36802f8989af69e9da5574eaf29c565c2269f79"
+    },
+    {
+      "file": "edge-extension/popup.html",
+      "bytes": 830,
+      "utf8": "valid",
+      "unicodeNoncharacters": 0,
+      "ascii": false,
+      "sha256": "7108087648face2017a35ce90b67b0c080a0cc15a13a0f6744be8ffef62102d6"
+    },
+    {
+      "file": "edge-extension/popup.js",
+      "bytes": 1547,
+      "utf8": "valid",
+      "unicodeNoncharacters": 0,
+      "ascii": true,
+      "sha256": "5d16bb487001abecdd283969c772afeb178087355c639bd36fabd57a1b2a27b1"
+    },
+    {
+      "file": "edge-extension/sidepanel.html",
+      "bytes": 315,
+      "utf8": "valid",
+      "unicodeNoncharacters": 0,
+      "ascii": false,
+      "sha256": "71b9728b517928ab4b79032a35560f4b1f169d94a9f4101a752bd564fc4dfca3"
+    },
+    {
+      "file": "edge-extension/sidepanel.js",
+      "bytes": 1360389,
+      "utf8": "valid",
+      "unicodeNoncharacters": 0,
+      "ascii": false,
+      "sha256": "2e67a13c2ecb771f71709bff413037daba8a84f55b3fcfb03ab6217c7e4a815b"
+    },
+    {
+      "file": "edge-extension/licenses/katex-fonts/FONT_PROVENANCE.json",
+      "bytes": 14008,
+      "utf8": "valid",
+      "unicodeNoncharacters": 0,
+      "ascii": true,
+      "sha256": "be4d4f4a31cfd1755ee805ebf3f90343b652963d6dabb3b51caa0e6e9eafa645"
+    },
+    {
+      "file": "edge-extension/icons/icon.svg",
+      "bytes": 453,
+      "utf8": "valid",
+      "unicodeNoncharacters": 0,
+      "ascii": true,
+      "sha256": "c35b0caa3218257ac81b7d53d7ce648043b8eb0c9f0bd4cedefb7c84bed11f26"
+    },
+    {
+      "file": "userscript/ChatGPT-Conversation-Navigator.user.js",
+      "bytes": 1485959,
+      "utf8": "valid",
+      "unicodeNoncharacters": 0,
+      "ascii": false,
+      "sha256": "a8b0d00e0686cc3571e8537844cda0633284801a7287338579a113181f1f68af"
+    }
+  ],
+  "iconSizes": [
+    16,
+    32,
+    48,
+    128
+  ],
+  "userScriptStandalone": true,
+  "remoteScriptDependencies": false,
+  "licenseFilesPresent": true,
+  "notes": "Structural/package and Chromium UTF-8 source validation only; not an Edge store or real Edge installation test."
+}

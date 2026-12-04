@@ -1,0 +1,20 @@
+{
+  "scope": "Actual background bundle parser, synthetic sparse delta; database not opened",
+  "passed": true,
+  "evidence": {
+    "path": [
+      "old",
+      "new-q",
+      "new-a"
+    ],
+    "head": "new-a",
+    "pending": [
+      "new-q",
+      "new-a"
+    ],
+    "status": "streaming",
+    "confidence": "observed",
+    "hash": "ccdbc825c52b2301:15",
+    "complete": "complete"
+  }
+}

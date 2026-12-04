@@ -1,0 +1,304 @@
+{
+  "version": "1.1.3",
+  "baseline": "1.1.2",
+  "baselineArchiveSha256": "91ec96ceab827f29cc134b950ea8a7f6783ae985f70b23555534d27192c1ff28",
+  "modifiedSourceModules": [
+    "packages/adapters/dom.ts",
+    "packages/core/index.ts",
+    "packages/ui/final-diagnostics.ts",
+    "packages/ui/index.ts",
+    "packages/ui/runtime.ts",
+    "packages/ui/workspace-presentation.ts"
+  ],
+  "protectedChecks": [
+    {
+      "path": "packages/adapters/bridge.ts",
+      "baseline": "603b142fb9ffe2b9ece06608e190dcf14f8adb57a3d0da6ede4e11e1abc6d4db",
+      "current": "603b142fb9ffe2b9ece06608e190dcf14f8adb57a3d0da6ede4e11e1abc6d4db",
+      "unchanged": true
+    },
+    {
+      "path": "packages/adapters/native-navigation.ts",
+      "baseline": "9361d0b349a799e1e31ad96723d4a771a33c8e4fd821ddfe60425e3cb85d770a",
+      "current": "9361d0b349a799e1e31ad96723d4a771a33c8e4fd821ddfe60425e3cb85d770a",
+      "unchanged": true
+    },
+    {
+      "path": "packages/adapters/navigation.ts",
+      "baseline": "392daa6f0269264afa04ebb522e5c6b65613641eea51fd88e826166b91a55ff3",
+      "current": "392daa6f0269264afa04ebb522e5c6b65613641eea51fd88e826166b91a55ff3",
+      "unchanged": true
+    },
+    {
+      "path": "packages/adapters/page-world.ts",
+      "baseline": "b036c8b274b22c6629fc80542fc7d2c2860b53dcddfbac3e0dcee53876917de0",
+      "current": "b036c8b274b22c6629fc80542fc7d2c2860b53dcddfbac3e0dcee53876917de0",
+      "unchanged": true
+    },
+    {
+      "path": "packages/core/views.ts",
+      "baseline": "e2cc8fbb070d172a89cdb25c0d1c147b5ce6ef66a06f8047604671fa172b9c1c",
+      "current": "e2cc8fbb070d172a89cdb25c0d1c147b5ce6ef66a06f8047604671fa172b9c1c",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/asset-licenses.ts",
+      "baseline": "d7c95e5114431a9cf48c98761ecb7a73f09b2a9959c873070be2c7c8db8c8779",
+      "current": "d7c95e5114431a9cf48c98761ecb7a73f09b2a9959c873070be2c7c8db8c8779",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/dom.ts",
+      "baseline": "95c89966fb904bd9cf95c1cfe3b0a94ed0a59636eeca88bd046f98c25bacb205",
+      "current": "95c89966fb904bd9cf95c1cfe3b0a94ed0a59636eeca88bd046f98c25bacb205",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/epub.ts",
+      "baseline": "3d7916e3d68c7116ad4140bb14576c05005976666b5d7da66f279bb95ddba9fe",
+      "current": "3d7916e3d68c7116ad4140bb14576c05005976666b5d7da66f279bb95ddba9fe",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/highlight.ts",
+      "baseline": "14e04292472359f5ec82e8d8a8975487d16c6157fdcd8fb293b148a2251a0996",
+      "current": "14e04292472359f5ec82e8d8a8975487d16c6157fdcd8fb293b148a2251a0996",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/html.ts",
+      "baseline": "c2bb4649a48d300f452f35156254e27dca2531990f675808425de8ebf5d4dc25",
+      "current": "c2bb4649a48d300f452f35156254e27dca2531990f675808425de8ebf5d4dc25",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/index.ts",
+      "baseline": "b7d42d116bd9607b27ea296288e1900467235c21ce43f72963b3510183266c5c",
+      "current": "b7d42d116bd9607b27ea296288e1900467235c21ce43f72963b3510183266c5c",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/katex-css.ts",
+      "baseline": "3a341f13937fef4022c92a03552c618569f78fa5ad860ff5dc44978d7d1224f3",
+      "current": "3a341f13937fef4022c92a03552c618569f78fa5ad860ff5dc44978d7d1224f3",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/markdown.ts",
+      "baseline": "dd90aa89a5254409655c892550b9970cbfdae419d6837257b4d356f7c9a79611",
+      "current": "dd90aa89a5254409655c892550b9970cbfdae419d6837257b4d356f7c9a79611",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/math-report.ts",
+      "baseline": "d5fd8fa87ca5cffdabe51124cae83f4edbb74e83eb7cb8008babf3ab98a58ac2",
+      "current": "d5fd8fa87ca5cffdabe51124cae83f4edbb74e83eb7cb8008babf3ab98a58ac2",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/math.ts",
+      "baseline": "0b76591290894936c799d704edb99cc8b8609d6a519504f4cae8bab525cb73b7",
+      "current": "0b76591290894936c799d704edb99cc8b8609d6a519504f4cae8bab525cb73b7",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/notes.ts",
+      "baseline": "edf6f46fd2713931016c45793d9450e3c3e733dcccea0b3c99b387e5608cfd0e",
+      "current": "edf6f46fd2713931016c45793d9450e3c3e733dcccea0b3c99b387e5608cfd0e",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/png.ts",
+      "baseline": "cb19be373eef2857d692ab3ae2c1e8743a91e68adf19a1ac581000b5f4b5d97c",
+      "current": "cb19be373eef2857d692ab3ae2c1e8743a91e68adf19a1ac581000b5f4b5d97c",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/raster.ts",
+      "baseline": "f8efd1a01738e1ae1f33f3e3ee2236027eb1f9871e4020b90a0dbf52edea7992",
+      "current": "f8efd1a01738e1ae1f33f3e3ee2236027eb1f9871e4020b90a0dbf52edea7992",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/resources.ts",
+      "baseline": "4263011c2181ce3122f0b72eb919e560a9930d4c237461237f2cc44fa6c14ffa",
+      "current": "4263011c2181ce3122f0b72eb919e560a9930d4c237461237f2cc44fa6c14ffa",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/shared.ts",
+      "baseline": "6dde43c7f026800ad04ab670184529e9ec3d2bdecfe7ecc9f7c1dbe3c55ba9e8",
+      "current": "6dde43c7f026800ad04ab670184529e9ec3d2bdecfe7ecc9f7c1dbe3c55ba9e8",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/table.ts",
+      "baseline": "653869e6f4eab1f8706ffe42a4a85b0bfadd7c7d094f6d8b0c56f055639cf184",
+      "current": "653869e6f4eab1f8706ffe42a4a85b0bfadd7c7d094f6d8b0c56f055639cf184",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/tex.ts",
+      "baseline": "f1ead81c82a7029d3aaa22741a2c52325866f62ce4a594254f26ae37aac18b33",
+      "current": "f1ead81c82a7029d3aaa22741a2c52325866f62ce4a594254f26ae37aac18b33",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/text.ts",
+      "baseline": "d89fbc036a6f0b2a846159d0ee1d466980f60442ade096030187a76901d5e262",
+      "current": "d89fbc036a6f0b2a846159d0ee1d466980f60442ade096030187a76901d5e262",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/tree.ts",
+      "baseline": "90fa9d55e7c4205e22549414e8217e187be6ad3e1df20883c51739e1da692467",
+      "current": "90fa9d55e7c4205e22549414e8217e187be6ad3e1df20883c51739e1da692467",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/word.ts",
+      "baseline": "ad39277983acdc9b1bc75f9a748f7b436113355dbdfc3645bab7ea7e1e0e4568",
+      "current": "ad39277983acdc9b1bc75f9a748f7b436113355dbdfc3645bab7ea7e1e0e4568",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/xml.ts",
+      "baseline": "cf1790b961b46deffdd2c16f0586257fb2693815316d6e0dc16a42b0f538b51d",
+      "current": "cf1790b961b46deffdd2c16f0586257fb2693815316d6e0dc16a42b0f538b51d",
+      "unchanged": true
+    },
+    {
+      "path": "packages/export/zip.ts",
+      "baseline": "71d1b281e3a769af70d0049e3163ae63b2c4f714837cce68a0f1f2b379cc13bf",
+      "current": "71d1b281e3a769af70d0049e3163ae63b2c4f714837cce68a0f1f2b379cc13bf",
+      "unchanged": true
+    },
+    {
+      "path": "packages/navigation/index.ts",
+      "baseline": "b364589ba1a718fe923361c006659090a5830a3b2ca415f6386dc77fa4146eef",
+      "current": "b364589ba1a718fe923361c006659090a5830a3b2ca415f6386dc77fa4146eef",
+      "unchanged": true
+    },
+    {
+      "path": "packages/scan/client.ts",
+      "baseline": "99bce66f5ec63ced9aa3883370c9aa54b00021048cfd7c0640eb87f1b3046a35",
+      "current": "99bce66f5ec63ced9aa3883370c9aa54b00021048cfd7c0640eb87f1b3046a35",
+      "unchanged": true
+    },
+    {
+      "path": "packages/scan/engine.ts",
+      "baseline": "b683195f374eb6ce7a4f36a82113c84f047596d48451c90bea0ea8548c92f10d",
+      "current": "b683195f374eb6ce7a4f36a82113c84f047596d48451c90bea0ea8548c92f10d",
+      "unchanged": true
+    },
+    {
+      "path": "packages/scan/index.ts",
+      "baseline": "1361d1ea798e8a8431ffa126bf386fded5eb3f66034b4a36db78c38dab0f08c7",
+      "current": "1361d1ea798e8a8431ffa126bf386fded5eb3f66034b4a36db78c38dab0f08c7",
+      "unchanged": true
+    },
+    {
+      "path": "packages/scan/page.ts",
+      "baseline": "2d16165f1fb922586833c32f87e695afd38762bf0b67677c5e68e833ded5c908",
+      "current": "2d16165f1fb922586833c32f87e695afd38762bf0b67677c5e68e833ded5c908",
+      "unchanged": true
+    },
+    {
+      "path": "packages/scan/resources.ts",
+      "baseline": "dcf6aab43dde4e6de633717234c84b72b0eb0cc7e11dfa56139721eb88a90c3d",
+      "current": "dcf6aab43dde4e6de633717234c84b72b0eb0cc7e11dfa56139721eb88a90c3d",
+      "unchanged": true
+    },
+    {
+      "path": "packages/scan/types.ts",
+      "baseline": "7c4c6b3f423cc6d6684611f05ff935173bafc2da100f9c82ceda7bc3aa088c5a",
+      "current": "7c4c6b3f423cc6d6684611f05ff935173bafc2da100f9c82ceda7bc3aa088c5a",
+      "unchanged": true
+    },
+    {
+      "path": "packages/search/index.ts",
+      "baseline": "996cf810dbe605ae4c11b563c086200db1514607a1d056eda92697a647286eaa",
+      "current": "996cf810dbe605ae4c11b563c086200db1514607a1d056eda92697a647286eaa",
+      "unchanged": true
+    },
+    {
+      "path": "packages/storage/fingerprint.ts",
+      "baseline": "6f0751e352461c7043fa9a39ae5321d1f80e2148afb703bdef6a8a9dbe08bb75",
+      "current": "6f0751e352461c7043fa9a39ae5321d1f80e2148afb703bdef6a8a9dbe08bb75",
+      "unchanged": true
+    },
+    {
+      "path": "packages/storage/index.ts",
+      "baseline": "1fcb07f35670ce4d57b90f403da55094499e9c282dcace61a3f7895f9b54d380",
+      "current": "1fcb07f35670ce4d57b90f403da55094499e9c282dcace61a3f7895f9b54d380",
+      "unchanged": true
+    },
+    {
+      "path": "packages/storage/port.ts",
+      "baseline": "a38b7cfb3e2418565099c856300e78cd946753f6d482f293b8a7a2f6cce6e7bd",
+      "current": "a38b7cfb3e2418565099c856300e78cd946753f6d482f293b8a7a2f6cce6e7bd",
+      "unchanged": true
+    },
+    {
+      "path": "packages/ui/final-presentation.ts",
+      "baseline": "64c4d0eb9cb96535f769852bd92e449c421a96d5931ba4e16a3485e6de668133",
+      "current": "64c4d0eb9cb96535f769852bd92e449c421a96d5931ba4e16a3485e6de668133",
+      "unchanged": true
+    },
+    {
+      "path": "packages/ui/styles.ts",
+      "baseline": "34246e7302c49d64ae2eabed9005f894452f67f7772e906c244560dfec18ed30",
+      "current": "34246e7302c49d64ae2eabed9005f894452f67f7772e906c244560dfec18ed30",
+      "unchanged": true
+    },
+    {
+      "path": "packages/ui/workspace-styles.ts",
+      "baseline": "e519ec5e96f61e0d53968219b837516a4a24dca9910ff71a17e074030aa7a6f3",
+      "current": "e519ec5e96f61e0d53968219b837516a4a24dca9910ff71a17e074030aa7a6f3",
+      "unchanged": true
+    },
+    {
+      "path": "packages/ui/runtime.ts",
+      "block": "runtime-navigation-action",
+      "baseline": "4e90d5a3b1aa11ebfca65637bffa23a39a78978f8380f07fc454aaf045ca0475",
+      "current": "4e90d5a3b1aa11ebfca65637bffa23a39a78978f8380f07fc454aaf045ca0475",
+      "unchanged": true
+    },
+    {
+      "path": "packages/ui/runtime.ts",
+      "block": "runtime-native-start",
+      "baseline": "b86811bdc1b510e6f08dcb4fb44223551f93215fb19943da2530556191425a6f",
+      "current": "b86811bdc1b510e6f08dcb4fb44223551f93215fb19943da2530556191425a6f",
+      "unchanged": true
+    },
+    {
+      "path": "packages/ui/index.ts",
+      "block": "modal-api",
+      "baseline": "51bb560d330761de45b54f02fd798893b954126bfee98e25154871ada8edffc1",
+      "current": "51bb560d330761de45b54f02fd798893b954126bfee98e25154871ada8edffc1",
+      "unchanged": true
+    },
+    {
+      "path": "packages/ui/workspace-presentation.ts",
+      "block": "timeline-layout",
+      "baseline": "ccd405d7aecdd8e4b71ab10d585eb587ac6e14f8b81acf13b64eb938e8cf39ef",
+      "current": "ccd405d7aecdd8e4b71ab10d585eb587ac6e14f8b81acf13b64eb938e8cf39ef",
+      "unchanged": true
+    },
+    {
+      "path": "packages/ui/workspace-presentation.ts",
+      "block": "timeline-fisheye",
+      "baseline": "e7ba453133a4d259831f2a10e5a49f2d5610cc39f566028b52022dfb57403d71",
+      "current": "e7ba453133a4d259831f2a10e5a49f2d5610cc39f566028b52022dfb57403d71",
+      "unchanged": true
+    },
+    {
+      "path": "packages/ui/workspace-presentation.ts",
+      "block": "timeline-jump",
+      "baseline": "59264708d8de181b1ddd0658cfebae390ef6031c9604ed65e8b4b57fabba7287",
+      "current": "59264708d8de181b1ddd0658cfebae390ef6031c9604ed65e8b4b57fabba7287",
+      "unchanged": true
+    }
+  ],
+  "passed": true
+}

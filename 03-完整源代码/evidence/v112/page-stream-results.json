@@ -1,0 +1,92 @@
+{
+  "scope": "Real release MAIN observer running against synthetic same-origin Window transport and Response/SSE; no live endpoint",
+  "checks": [
+    {
+      "name": "edge-main",
+      "status": "passed",
+      "evidence": {
+        "status": [
+          "live-turn-start",
+          "live-turn-end"
+        ],
+        "deltas": [
+          {
+            "count": 1,
+            "partial": "complete",
+            "body": "old",
+            "status": "complete"
+          },
+          {
+            "count": 1,
+            "partial": "partial",
+            "body": "new question",
+            "status": "complete"
+          },
+          {
+            "count": 1,
+            "partial": "partial",
+            "body": "stream part",
+            "status": "streaming"
+          },
+          {
+            "count": 1,
+            "partial": "partial",
+            "body": "full final",
+            "status": "complete"
+          },
+          {
+            "count": 1,
+            "partial": "partial",
+            "body": "full final",
+            "status": "complete"
+          }
+        ],
+        "unchangedResponse": true
+      }
+    },
+    {
+      "name": "userscript",
+      "status": "passed",
+      "evidence": {
+        "status": [
+          "live-turn-start",
+          "live-turn-end"
+        ],
+        "deltas": [
+          {
+            "count": 1,
+            "partial": "complete",
+            "body": "old",
+            "status": "complete"
+          },
+          {
+            "count": 1,
+            "partial": "partial",
+            "body": "new question",
+            "status": "complete"
+          },
+          {
+            "count": 1,
+            "partial": "partial",
+            "body": "stream part",
+            "status": "streaming"
+          },
+          {
+            "count": 1,
+            "partial": "partial",
+            "body": "full final",
+            "status": "complete"
+          },
+          {
+            "count": 1,
+            "partial": "partial",
+            "body": "full final",
+            "status": "complete"
+          }
+        ],
+        "unchangedResponse": true
+      }
+    }
+  ],
+  "pageErrors": []
+}

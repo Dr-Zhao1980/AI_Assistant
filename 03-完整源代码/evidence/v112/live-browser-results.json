@@ -1,0 +1,206 @@
+{
+  "scope": "Actual distributed JS, instrumented entry and route for synthetic about:blank fixture. No real login.",
+  "checks": [
+    {
+      "name": "edge_baseline_hidden_head",
+      "status": "passed",
+      "ms": 1109,
+      "evidence": {
+        "pathLength": 6
+      }
+    },
+    {
+      "name": "edge_fixed_hidden_head",
+      "status": "passed",
+      "ms": 806,
+      "evidence": {
+        "pathLength": 7
+      }
+    },
+    {
+      "name": "edge_streaming_directory",
+      "status": "passed",
+      "ms": 2893,
+      "evidence": {
+        "path": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "answer": "Full answer beta",
+        "search": true,
+        "scrollWrites": 0
+      }
+    },
+    {
+      "name": "edge_continuous_submissions",
+      "status": "passed",
+      "ms": 2551,
+      "evidence": {
+        "path": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "historicalNotAppended": true,
+        "scrollWrites": 0
+      }
+    },
+    {
+      "name": "edge_stale_snapshot",
+      "status": "passed",
+      "ms": 1744,
+      "evidence": {
+        "provisionalCleared": true
+      }
+    },
+    {
+      "name": "edge_timeline_growth",
+      "status": "passed",
+      "ms": 1715,
+      "evidence": {
+        "ticks": 4,
+        "scrollWrites": 0
+      }
+    },
+    {
+      "name": "edge_end_resync",
+      "status": "passed",
+      "ms": 5829,
+      "evidence": {
+        "requests": [
+          "resync"
+        ],
+        "scrollWrites": 0
+      }
+    },
+    {
+      "name": "edge_capture_off",
+      "status": "passed",
+      "ms": 1684,
+      "evidence": {
+        "path": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "name": "userscript_baseline_hidden_head",
+      "status": "passed",
+      "ms": 518,
+      "evidence": {
+        "pathLength": 6
+      }
+    },
+    {
+      "name": "userscript_fixed_hidden_head",
+      "status": "passed",
+      "ms": 541,
+      "evidence": {
+        "pathLength": 7
+      }
+    },
+    {
+      "name": "userscript_streaming_directory",
+      "status": "passed",
+      "ms": 2671,
+      "evidence": {
+        "path": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "answer": "Full answer beta",
+        "search": true,
+        "scrollWrites": 0
+      }
+    },
+    {
+      "name": "userscript_continuous_submissions",
+      "status": "passed",
+      "ms": 2456,
+      "evidence": {
+        "path": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "historicalNotAppended": true,
+        "scrollWrites": 0
+      }
+    },
+    {
+      "name": "userscript_stale_snapshot",
+      "status": "passed",
+      "ms": 1605,
+      "evidence": {
+        "provisionalCleared": true
+      }
+    },
+    {
+      "name": "userscript_timeline_growth",
+      "status": "passed",
+      "ms": 1363,
+      "evidence": {
+        "ticks": 4,
+        "scrollWrites": 0
+      }
+    },
+    {
+      "name": "userscript_end_resync",
+      "status": "passed",
+      "ms": 5724,
+      "evidence": {
+        "requests": [
+          "resync"
+        ],
+        "scrollWrites": 0
+      }
+    },
+    {
+      "name": "userscript_capture_off",
+      "status": "passed",
+      "ms": 1668,
+      "evidence": {
+        "path": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    }
+  ],
+  "pageErrors": []
+}
